@@ -171,7 +171,7 @@ footer a:focus-visible { outline-color: #fff1ab; }
 }
 .fireflies, .firefly-toggle, .firefly-control { display: none; }
 @media (prefers-reduced-motion: no-preference) {
-  html { scroll-behavior: smooth; }
+  html:not(:has(.route:target)) { scroll-behavior: smooth; }
   .firefly-toggle { display: block; }
   .firefly-control {
     display: grid; place-items: center; position: absolute; right: .65rem; bottom: .65rem; z-index: 2;
