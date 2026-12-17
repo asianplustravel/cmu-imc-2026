@@ -412,6 +412,33 @@ footer a:focus-visible { outline-color: #fff1ab; }
 .films iframe { display: block; width: 100%; aspect-ratio: 9/16; border: 0; border-radius: 1rem; background: var(--deep); }
 .films p { margin-top: .8rem; }
 .films .text-link { color: #304d37; }
+.films .other-reel { display: flex; }
+.route .other-reel { display: none; }
+.reel-preview {
+  position: relative;
+  width: min(100%, 15rem);
+  margin-inline: auto;
+  border-radius: 1rem;
+  overflow: hidden;
+}
+.reel-preview img { width: 100%; }
+.reel-preview::after {
+  content: "▶";
+  position: absolute;
+  left: 50%;
+  top: 76%;
+  transform: translate(-50%, -50%);
+  display: grid;
+  place-items: center;
+  width: 3.25rem;
+  height: 3.25rem;
+  border: 2px solid white;
+  border-radius: 50%;
+  background: #13281ecc;
+  color: white;
+  font-size: 1.3rem;
+  text-indent: .15em;
+}
 .films .reel-link { display: flex; width: fit-content; margin-top: .85rem; }
 .route .films {
   grid-template-columns: minmax(0, 13rem) 1fr;
