@@ -255,11 +255,38 @@ h3 { font-size: clamp(1.45rem, 2.5vw, 1.85rem); }
 .map-image { display: block; border: 1px solid var(--edge); border-radius: .55rem; overflow: hidden; }
 .map-image picture { display: block; }
 .map-image img { width: 100%; }
-.route-resources { display: flex; flex-wrap: wrap; gap: .3rem 1rem; }
+.map-definitions { position: absolute; }
+.travel-diagram { position: relative; }
+.map-stops, .map-lunch {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  pointer-events: none;
+}
+.map-lunch { display: none; }
+/* Match the picture source: the HD map sits inside a 1920 × 1080 itinerary. */
+@media (any-pointer: coarse), (max-width: 48rem) {
+  .map-stops { top: 12.222222%; width: 65.9375%; }
+  .map-lunch { display: block; }
+}
+.route-resources { display: grid; grid-template-columns: repeat(4, auto); gap: .55rem; }
+.route-resources a {
+  display: flex; align-items: center; justify-content: center; min-height: 46px;
+  padding: .6rem 1rem; border: 1px solid #314e39; border-radius: .85rem;
+  background: #38583f; color: #fffdf3; font-weight: 700; text-decoration: none;
+  box-shadow: 0 3px 0 #233924; text-align: center;
+}
+.route-resources .photos-link { background: #ffe4a0; border-color: #cda754; color: #453017; box-shadow: 0 3px 0 #bb9147; }
+.route-resources .photos-link:last-child { background: #daebca; border-color: #9eb782; color: #203d30; box-shadow: 0 3px 0 #879e67; }
+.route-resources a:hover { filter: brightness(.94); }
+.route-resources a:active { transform: translateY(2px); box-shadow: none; }
+@media (max-width: 60rem) {
+  .route-resources { width: 100%; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .route-resources a { padding: .6rem .2rem; font-size: clamp(.83rem, 3.8vw, 1rem); }
+}
 .travel-maps { scroll-margin-top: 1rem; margin-bottom: 2rem; }
 .travel-maps h2 { margin-bottom: .75rem; }
 .gallery { margin-bottom: 2rem; }
-.route-resources .photos-link { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
 .video-pair {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
