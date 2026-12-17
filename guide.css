@@ -255,7 +255,7 @@ body:has(.lunch[open]) { overflow: hidden; }
 .bus-example figure { margin: 0; text-align: center; }
 .coach { position: relative; overflow: hidden; aspect-ratio: 1.85; }
 .coach img:first-child { width: 123%; max-width: none; position: absolute; left: -12%; top: -23%; }
-.coach .windshield { position: absolute; left: 16%; top: 36%; width: 20%; transform: skew(-6deg, -2deg); border: 1px solid #fff9; }
+.coach .windshield { position: absolute; right: 63%; bottom: 37.5%; width: 10%; transform: skew(-6deg, -2deg); outline: 1px solid #fff9; }
 .handheld { width: 90%; margin: auto; }
 .handheld img { width: 100%; border-radius: .25rem; box-shadow: 0 3px 6px #0002; }
 .handheld::after { content: ""; display: block; width: 3%; height: 1.4rem; background: #a27a4d; margin: auto; }
