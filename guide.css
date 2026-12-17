@@ -118,6 +118,20 @@ h3 { font-size: clamp(1.45rem, 2.5vw, 1.85rem); }
 }
 .route-bar a { display: inline-flex; align-items: center; min-height: 44px; }
 .route-bar time { color: var(--ink); }
+.home-button {
+  display: inline-flex; align-items: center; justify-content: center; gap: .4rem;
+  min-height: 44px; padding: .5rem .9rem; border-radius: .8rem;
+  font-weight: 700; color: #fffdf3; background: #38583f;
+  box-shadow: 0 2px 0 #233924; text-decoration: none;
+}
+.home-button::before {
+  content: ""; width: 1.15rem; height: 1.15rem; background: currentColor;
+  clip-path: polygon(0 43%,50% 0,100% 43%,90% 43%,90% 96%,61% 96%,61% 61%,39% 61%,39% 96%,10% 96%,10% 43%);
+}
+.route-bar .home-button { margin: .5rem 0; }
+.footer-actions .home-button { background: #ffe4a0; color: #263d2b; }
+.home-button:hover { filter: brightness(1.12); }
+.home-button:active { transform: translateY(2px); box-shadow: none; }
 @media (max-width: 22rem) {
   .route-bar time { order: 1; flex-basis: 100%; }
 }
