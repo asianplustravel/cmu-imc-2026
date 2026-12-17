@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#1f3b28">
   <title>Chiang Mai Day Tours · CMU IMC 2026</title>
   <link rel="icon" href="assets/imc-icon.png">
-  <link rel="stylesheet" href="guide.css?v=menu-languages">
+  <link rel="stylesheet" href="guide.css?v=offline-1">
 </head>
 <body>
   <a class="skip" href="#routes">Skip to tour routes</a>
@@ -35,6 +35,7 @@
         <div class="route-resources"><a href="#route-maps" class="text-link">Travel maps</a><a href="#gallery" class="text-link">Videos</a><a href="https://photos.app.goo.gl/YLsigvRYQ8PizXnf7" class="photos-link" target="_blank" rel="noopener"><span class="photo-icon" aria-hidden="true"></span>Route 01 photos ↗</a>
           <a href="https://photos.app.goo.gl/YzbuDtJfZthTS8Gm7" class="photos-link" target="_blank" rel="noopener"><span class="photo-icon" aria-hidden="true"></span>Route 02 photos ↗</a></div>
       </div>
+      <div class="offline-status" role="status" hidden></div>
       <nav class="route-links" aria-label="Tour routes">
         <a href="#route-01" class="route-choice choice-01">
           <img src="assets/hugchang-elephant-mo-hom.webp" width="80" height="80" alt="">
@@ -52,6 +53,7 @@
           <a href="#route-01" aria-current="page"><span>Route 01</span>Hugchang</a>
           <a href="#route-02"><span>Route 02</span>On Tai Farm</a>
         </nav>
+        <div class="offline-status" role="status" hidden></div>
         <nav class="route-bar" aria-label="Route 01 navigation">
           <a class="home-button" href="#routes">Home</a>
           <time datetime="2026-12-20">20 Dec 2026</time>
@@ -314,6 +316,7 @@
           <a href="#route-01"><span>Route 01</span>Hugchang</a>
           <a href="#route-02" aria-current="page"><span>Route 02</span>On Tai Farm</a>
         </nav>
+        <div class="offline-status" role="status" hidden></div>
         <nav class="route-bar" aria-label="Route 02 navigation">
           <a class="home-button" href="#routes">Home</a>
           <time datetime="2026-12-20">20 Dec 2026</time>
@@ -563,7 +566,7 @@
     <section class="gallery wrap" id="gallery" aria-label="Tour videos" tabindex="-1">
       <div class="video-pair">
         <section class="films panel" id="videos" tabindex="-1" aria-labelledby="film-title">
-          <iframe title="Route 01 · Elephant Care Center" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2FCMU.IMC%2Fvideos%2F2147232532858432%2F&amp;show_text=false&amp;width=360"></iframe>
+          <iframe title="Route 01 · Elephant Care Center" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen data-src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2FCMU.IMC%2Fvideos%2F2147232532858432%2F&amp;show_text=false&amp;width=360"></iframe>
           <div>
             <h2 id="film-title">Elephant Care Center</h2>
             <p>Route 01 · Hugchang · 1 min 18 sec</p>
@@ -742,6 +745,110 @@
     }
     showRoute();
     window.addEventListener('hashchange', showRoute);
+
+    const statusBars = document.querySelectorAll('.offline-status');
+    const video = films.querySelector('iframe');
+    let savedPage = document.documentElement.hasAttribute('data-saved');
+    let state = 'saving';
+    let checking = false;
+
+    function displayAvailability() {
+      const offline = savedPage || !navigator.onLine;
+      document.documentElement.classList.toggle('offline', offline);
+      if (offline) video.removeAttribute('src');
+      else if (!video.hasAttribute('src')) video.src = video.dataset.src;
+      let message = 'Saving both routes for offline use…';
+      if (state === 'ready') message = offline ? 'Offline · Both routes saved' : 'Online · Ready for offline use';
+      if (state === 'failed') message = 'Offline copy incomplete · Reconnect and retry';
+      if (state === 'unsupported') message = 'Offline saving unavailable in this browser';
+      for (const bar of statusBars) {
+        bar.hidden = false;
+        bar.dataset.state = state;
+        bar.textContent = message;
+        if (state === 'failed' && navigator.onLine) {
+          const retry = document.createElement('button');
+          retry.textContent = 'Retry';
+          retry.onclick = prepareGuide;
+          bar.append(retry);
+        }
+        if (offline) {
+          const note = document.createElement('small');
+          note.textContent = 'Videos, Google Photos and WhatsApp need internet.';
+          bar.append(note);
+        }
+      }
+    }
+
+    async function prepareGuide() {
+      if (checking) return;
+      if (!('serviceWorker' in navigator)) {
+        state = 'unsupported';
+        displayAvailability();
+        return;
+      }
+      checking = true;
+      state = 'saving';
+      displayAvailability();
+      try {
+        const sw = navigator.serviceWorker;
+        let registration = await sw.getRegistration('./');
+        if (!registration?.active || registration.scope !== new URL('./', location.href).href) {
+          registration = await sw.register('./sw.js', {scope: './', updateViaCache: 'none'});
+        } else if (navigator.onLine && !savedPage) {
+          registration.update().catch(() => {});
+        }
+        const worker = registration.active || registration.installing || registration.waiting;
+        if (!worker) throw new Error('No worker available');
+        if (worker.state === 'redundant') throw new Error('Installation failed');
+        if (worker.state !== 'activated') {
+          await new Promise((resolve, reject) => {
+            worker.addEventListener('statechange', () => {
+              if (worker.state === 'activated') resolve();
+              if (worker.state === 'redundant') reject();
+            });
+          });
+        }
+        const ready = await new Promise(resolve => {
+          const channel = new MessageChannel();
+          const timer = setTimeout(() => resolve(false), 60000);
+          channel.port1.onmessage = event => {
+            clearTimeout(timer);
+            channel.port1.close();
+            resolve(event.data);
+          };
+          worker.postMessage('check-guide', [channel.port2]);
+        });
+        state = ready ? 'ready' : 'failed';
+      } catch {
+        state = 'failed';
+      } finally {
+        checking = false;
+        displayAvailability();
+      }
+    }
+
+    async function reconnect() {
+      if (!navigator.onLine) return;
+      if (savedPage) {
+        try {
+          const check = await fetch('./index.html', {method: 'HEAD', cache: 'no-store'});
+          if (!check.ok || check.redirected) return;
+        } catch { return; }
+      }
+      savedPage = false;
+      prepareGuide();
+    }
+    window.addEventListener('offline', displayAvailability);
+    window.addEventListener('online', reconnect);
+    // Recheck a timed-out navigation even if Wi-Fi never disconnected.
+    if (savedPage) {
+      const probe = setInterval(() => {
+        if (!savedPage) clearInterval(probe);
+        else if (!document.hidden) reconnect();
+      }, 30000);
+    }
+    navigator.serviceWorker?.addEventListener('controllerchange', prepareGuide);
+    prepareGuide();
   </script>
 </body>
 </html>
