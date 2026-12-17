@@ -259,11 +259,36 @@ h3 { font-size: clamp(1.45rem, 2.5vw, 1.85rem); }
 .travel-maps { scroll-margin-top: 1rem; margin-bottom: 2rem; }
 .travel-maps h2 { margin-bottom: .75rem; }
 .gallery { margin-bottom: 2rem; }
-.gallery-card { background: #f2e6ef; border-color: #ddccdb; padding: clamp(1.1rem,4vw,2rem); }
-.gallery-card h2 { color: #543553; }
-.gallery-card p { margin: .6rem 0 .95rem; }
+.route-resources .photos-link { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+.video-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(.5rem, 2vw, 1.25rem);
+}
+.video-pair .films {
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  gap: .9rem;
+  padding: clamp(.4rem, 2vw, 1.4rem);
+  text-align: center;
+}
+.video-pair .films:first-child { background: #fff1cf; }
+.video-pair .films :is(iframe, .reel-preview) {
+  width: 100%;
+  max-width: 20rem;
+  margin-inline: auto;
+  aspect-ratio: 9/16;
+  display: block;
+}
+.video-pair h2 { font-size: clamp(1rem, 3.5vw, 1.8rem); }
+.video-pair .films p { margin-top: .35rem; }
+.video-pair .films .text-link { justify-content: center; }
+@media (max-width: 36rem) {
+  .video-pair .films { font-size: .82rem; }
+  .video-pair .films h2 { min-height: 2.2em; }
+  .video-pair .films p { min-height: 3.1em; }
+}
 .button { display: inline-flex; min-height: 46px; align-items: center; background: var(--plum); color: #fff; text-decoration: none; padding: .5rem .9rem; border-radius: .7rem; font-weight: 800; }
-.album-preview { display: block; margin-top: .75rem; width: 100%; height: 19rem; border: 1px solid #ddccdb; border-radius: .55rem; background: white; }
 footer { background: #41462d; color: #fff8e2; font-size: .875rem; line-height: 1.45; }
 .footer-inner { display: flex; flex-wrap: wrap; align-items: start; justify-content: center; gap: .85rem clamp(1.5rem, 5vw, 3.5rem); padding-block: 1rem; }
 .company-details, .footer-connect { display: grid; justify-items: start; gap: .3rem; min-width: 0; }
@@ -412,8 +437,6 @@ footer a:focus-visible { outline-color: #fff1ab; }
 .films iframe { display: block; width: 100%; aspect-ratio: 9/16; border: 0; border-radius: 1rem; background: var(--deep); }
 .films p { margin-top: .8rem; }
 .films .text-link { color: #304d37; }
-.films .other-reel { display: flex; }
-.route .other-reel { display: none; }
 .reel-preview {
   position: relative;
   width: min(100%, 15rem);
