@@ -253,22 +253,7 @@ h3 { font-size: clamp(1.45rem, 2.5vw, 1.85rem); }
 }
 .map h3 { font-family: inherit; font-size: 1rem; line-height: 1.4; margin-bottom: .55rem; }
 .map-image { display: block; border: 1px solid var(--edge); border-radius: .55rem; overflow: hidden; }
-.map-image picture { display: block; }
 .map-image img { width: 100%; }
-.map-definitions { position: absolute; }
-.travel-diagram { position: relative; }
-.map-stops, .map-lunch {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  pointer-events: none;
-}
-.map-lunch { display: none; }
-/* Match the picture source: the HD map sits inside a 1920 × 1080 itinerary. */
-@media (any-pointer: coarse), (max-width: 48rem) {
-  .map-stops { top: 12.222222%; width: 65.9375%; }
-  .map-lunch { display: block; }
-}
 .route-resources { display: grid; grid-template-columns: repeat(4, auto); gap: .55rem; }
 .route-resources a {
   display: flex; align-items: center; justify-content: center; min-height: 46px;

@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#1f3b28">
   <title>Chiang Mai Day Tours · CMU IMC 2026</title>
   <link rel="icon" href="assets/imc-icon.png">
-  <link rel="stylesheet" href="guide.css?v=route-buttons-stops">
+  <link rel="stylesheet" href="guide.css?v=maps-final">
 </head>
 <body>
   <a class="skip" href="#routes">Skip to tour routes</a>
@@ -28,64 +28,6 @@
       </div>
     </div>
   </header>
-  <svg class="map-definitions" width="0" height="0" aria-hidden="true">
-    <defs>
-      <linearGradient id="valley" x1="0" y1="0" x2="1" y2=".25">
-        <stop stop-color="#e7efde"/>
-        <stop offset=".32" stop-color="#f5f4ef"/>
-        <stop offset=".69" stop-color="#f5f4ef"/>
-        <stop offset="1" stop-color="#cde4c2"/>
-      </linearGradient>
-      <filter id="soft-terrain" x="-25%" y="-40%" width="150%" height="180%">
-        <feGaussianBlur stdDeviation="5"/>
-      </filter>
-      <clipPath id="terrain-edge"><path d="M510 78 H812 A84 84 0 0 0 773 149 V177 H510Z"/></clipPath>
-      <g id="stop-dot" stroke="white" stroke-width="4">
-        <circle r="15"/><circle r="2.5" fill="white"/>
-      </g>
-      <g id="farm-stop" font-family="Segoe UI, Arial, sans-serif" fill="#203b32">
-        <rect y="3" width="202" height="68" rx="10" fill="#243a2630"/>
-        <rect width="202" height="68" rx="10" fill="white"/>
-        <rect width="5" height="68" rx="2" fill="#b46814"/>
-        <text x="15" y="28" font-size="22" font-weight="700">On Tai Farm</text>
-        <text x="15" y="52" font-size="16">13:00 · Thai set lunch</text>
-      </g>
-      <g id="monbali-stop" font-family="Segoe UI, Arial, sans-serif" fill="#203b32">
-        <rect y="3" width="254" height="68" rx="10" fill="#243a2630"/>
-        <rect width="254" height="68" rx="10" fill="white"/>
-        <rect width="5" height="68" rx="2" fill="#007c80"/>
-        <text x="15" y="28" font-size="22" font-weight="700">Monbali</text>
-        <text x="15" y="52" font-size="16">Tie-dye &amp; rice planting</text>
-      </g>
-      <g id="mae-taeng-stops" font-family="Segoe UI, Arial, sans-serif" fill="#223924">
-        <!-- Continue the road between the two visible ends of the printed route. -->
-        <g clip-path="url(#terrain-edge)">
-          <rect x="521" y="84" width="261" height="78" rx="10" fill="url(#valley)" filter="url(#soft-terrain)"/>
-          <rect x="523" y="87" width="256" height="69" rx="7" fill="url(#valley)"/>
-        </g>
-        <path d="M473 167 L505 80" stroke="#d4e4ca" stroke-width="7"/>
-        <path d="M531 85 C543 95 564 97 576 108 S593 134 604 157" fill="none" stroke="white" stroke-width="16"/>
-        <path d="M531 85 C543 95 564 97 576 108 S593 134 604 157" fill="none" stroke="#b6481b" stroke-width="10"/>
-        <path d="M531 85 C543 95 564 97 576 108 S593 134 604 157" fill="none" stroke="white" stroke-width="7" stroke-dasharray="13 13" stroke-linecap="round"/>
-        <path d="M531 85 C543 95 564 97 576 108 S593 134 604 157" fill="none" stroke="#233d2b" stroke-width="4" stroke-dasharray="13 13" stroke-linecap="round"/>
-        <path d="M507 73 L569 43" stroke="#5c6855" stroke-width="1.6"/>
-        <path d="M463 175 L595 138" stroke="#65533a" stroke-width="1.8"/>
-        <use href="#stop-dot" x="507" y="73" fill="#b6481b"/>
-        <use href="#stop-dot" x="595" y="138" fill="#b46814"/>
-        <g transform="translate(551 13)">
-          <rect y="3" width="265" height="62" rx="10" fill="#243a2630"/>
-          <rect width="265" height="62" rx="10" fill="white"/>
-          <rect width="5" height="62" rx="2" fill="#b6481b"/>
-          <text x="16" y="26" font-size="21" font-weight="700">Hugchang The Retreat</text>
-          <text x="16" y="49" font-size="16" fill="#495449">Elephant care · Mae Taeng</text>
-        </g>
-        <rect x="178" y="147" width="6" height="62" rx="2" fill="#b46814"/>
-        <rect x="184" y="149" width="288" height="58" rx="9" fill="white"/>
-        <text x="194" y="173" font-size="22" font-weight="700">Local Restaurant</text>
-        <text x="194" y="196" font-size="16" fill="#495449">13:00 · Buffet lunch</text>
-      </g>
-    </defs>
-  </svg>
   <main>
     <section class="wrap choose" id="routes" aria-labelledby="route-heading" tabindex="-1">
       <div class="section-heading">
@@ -269,27 +211,14 @@
         </section>
         <section class="map panel" id="maps-01" tabindex="-1">
           <h3>Travel map · Route 01</h3>
-          <div class="map-image travel-diagram">
-            <picture>
-              <source media="(any-pointer: coarse), (max-width: 48rem)" srcset="assets/travel-map-01.png" width="1920" height="1080">
-              <img src="assets/travel-map-01-preview.webp" width="1266" height="852" alt="Route 01 road map from the Faculty of Medicine, CMU to Local Restaurant and Hugchang The Retreat, then to Furama Chiang Mai." loading="lazy" decoding="async">
-            </picture>
-            <svg class="map-stops" viewBox="0 0 1266 852" aria-hidden="true">
-              <use href="#mae-taeng-stops" transform="translate(0 0)"/>
-            </svg>
-            <svg class="map-lunch" viewBox="0 0 1920 1080" aria-hidden="true">
-              <rect x="1408" y="322" width="450" height="31" fill="#f8f5e9"/>
-              <text x="1412" y="344" fill="#223924" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700">Local Restaurant</text>
-            </svg>
+          <div class="map-image">
+            <img src="assets/maps/travel-map-01.svg" width="1266" height="852" alt="Route 01 road map from the Faculty of Medicine, CMU to Local Restaurant and Hugchang The Retreat, then to Furama Chiang Mai." loading="lazy" decoding="async">
           </div>
         </section>
         <section class="map panel">
           <h3>Activity map · Hugchang</h3>
           <div class="map-image">
-            <picture>
-              <source media="(any-pointer: coarse), (max-width: 48rem)" srcset="assets/activity-map-01-hd.webp" width="3364" height="2150">
-              <img src="assets/activity-map-01-preview.webp" width="1440" height="920" alt="Hugchang activity map with six activity stations and a restroom marker beside Station 1." loading="lazy" decoding="async">
-            </picture>
+            <img src="assets/maps/activity-map-01-hd.webp" width="3364" height="2150" alt="Hugchang activity map with six activity stations and a restroom marker beside Station 1." loading="lazy" decoding="async">
           </div>
         </section>
       </article>
@@ -429,52 +358,21 @@
         </section>
         <section class="map panel" id="maps-02" tabindex="-1">
           <h3>Travel map · Route 02</h3>
-          <div class="map-image travel-diagram">
-            <picture>
-              <source media="(any-pointer: coarse), (max-width: 48rem)" srcset="assets/travel-map-02.png" width="1920" height="1080">
-              <img src="assets/travel-map-02-preview.webp" width="1266" height="852" alt="Route 02 road map from the Faculty of Medicine, CMU to On Tai Farm for lunch and Monbali for activities, then to Furama Chiang Mai." loading="lazy" decoding="async">
-            </picture>
-            <svg class="map-stops" viewBox="0 0 1266 852" aria-hidden="true">
-              <rect x="772" y="174" width="484" height="145" rx="14" fill="#e3f1e8" stroke="#98bcb2" stroke-width="2"/>
-              <text x="789" y="200" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#007579">ON TAI CULTURAL VILLAGE</text>
-              <path d="M898 275 L919 554 M1058 296 L1041 551" stroke="#556856" stroke-width="2"/>
-              <use href="#farm-stop" x="781" y="212"/>
-              <use href="#monbali-stop" x="993" y="238"/>
-              <path d="M1010 566 H1029 L1041 551" fill="none" stroke="#007c80" stroke-width="10" stroke-linecap="round"/>
-              <use href="#stop-dot" x="919" y="554" fill="#b46814"/>
-              <use href="#stop-dot" x="1041" y="551" fill="#007c80"/>
-            </svg>
+          <div class="map-image">
+            <img src="assets/maps/travel-map-02.svg" width="1266" height="852" alt="Route 02 road map from the Faculty of Medicine, CMU to On Tai Farm for lunch and Monbali for activities, then to Furama Chiang Mai." loading="lazy" decoding="async">
           </div>
         </section>
         <section class="map panel">
           <h3>Activity map · On Tai</h3>
           <div class="map-image">
-            <picture>
-              <source media="(any-pointer: coarse), (max-width: 48rem)" srcset="assets/activity-map-02-hd.webp" width="3138" height="1990">
-              <img src="assets/activity-map-02-preview.webp" width="1440" height="913" alt="On Tai Monbali activity map showing the tie-dye and rice-planting stations, the herbal drink stop and the restrooms." loading="lazy" decoding="async">
-            </picture>
+            <img src="assets/maps/activity-map-02-hd.webp" width="3138" height="1990" alt="On Tai Monbali activity map showing the tie-dye and rice-planting stations, the herbal drink stop and the restrooms." loading="lazy" decoding="async">
           </div>
         </section>
       </article>
     <section class="travel-maps wrap" id="route-maps" aria-labelledby="route-maps-heading" tabindex="-1">
       <h2 id="route-maps-heading">Travel maps</h2>
-      <div class="map-image travel-diagram">
-        <picture>
-          <source media="(any-pointer: coarse), (max-width: 48rem)" srcset="assets/travel-map-overview.png" width="1920" height="1080">
-          <img src="assets/travel-map-overview-preview.webp" width="1266" height="852" alt="Overview of both driving routes from the Faculty of Medicine, CMU. Route 01 heads north to Local Restaurant and Hugchang The Retreat in Mae Taeng, Route 02 heads east to On Tai, and both return to Furama Chiang Mai." loading="lazy" decoding="async">
-        </picture>
-        <svg class="map-stops" viewBox="0 0 1266 852" aria-hidden="true">
-          <use href="#mae-taeng-stops" transform="translate(-106 -8.5)"/>
-          <path d="M784 745 L784 803 M917 759 L902 798" stroke="#556856" stroke-width="2"/>
-          <use href="#farm-stop" x="702" y="679"/>
-          <use href="#monbali-stop" x="916" y="731"/>
-          <use href="#stop-dot" x="784" y="803" fill="#b46814"/>
-          <use href="#stop-dot" x="902" y="798" fill="#007c80"/>
-        </svg>
-        <svg class="map-lunch" viewBox="0 0 1920 1080" aria-hidden="true">
-          <rect x="1408" y="268" width="425" height="30" fill="#fffdf5"/>
-          <text x="1412" y="288" fill="#223924" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="400">Lunch at Local Restaurant</text>
-        </svg>
+      <div class="map-image">
+        <img src="assets/maps/travel-map-overview.svg" width="1266" height="852" alt="Overview of both driving routes from the Faculty of Medicine, CMU. Route 01 heads north to Local Restaurant and Hugchang The Retreat in Mae Taeng, Route 02 heads east to On Tai, and both return to Furama Chiang Mai." loading="lazy" decoding="async">
       </div>
     </section>
     <section class="gallery wrap" id="gallery" aria-label="Tour videos" tabindex="-1">
