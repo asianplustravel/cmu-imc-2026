@@ -413,6 +413,18 @@ footer a:focus-visible { outline-color: #fff1ab; }
 .films p { margin-top: .8rem; }
 .films h3 { margin-top: 1.5rem; font-size: 1.35rem; }
 .films a { color: #304d37; }
+.route .films {
+  grid-template-columns: minmax(0, 13rem) 1fr;
+  background: var(--cover-start);
+  padding: 1rem;
+  margin-top: .9rem;
+}
+.route .films h2 { font-size: clamp(1.4rem, 3vw, 2.1rem); }
+.route .films h3 { margin-top: .85rem; }
+@media (max-width: 36rem) {
+  .route .films { grid-template-columns: 1fr; gap: .8rem; }
+  .route .films iframe { max-width: 15rem; }
+}
 @media (prefers-reduced-motion: no-preference) {
   .route-02 .fireflies span {
     background: #487b36;

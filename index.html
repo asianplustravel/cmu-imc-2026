@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#1f3b28">
   <title>Chiang Mai Day Tours · CMU IMC 2026</title>
   <link rel="icon" href="assets/imc-icon.png">
-  <link rel="stylesheet" href="guide.css?v=day-guide-2">
+  <link rel="stylesheet" href="guide.css?v=route-video">
 </head>
 <body>
   <a class="skip" href="#routes">Skip to tour routes</a>
@@ -383,8 +383,8 @@
       <section class="films panel" id="videos" tabindex="-1" aria-labelledby="film-title">
         <iframe title="CMU IMC cultural trips video" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2FCMU.IMC%2Fvideos%2F2147232532858432%2F&amp;show_text=false&amp;width=360"></iframe>
         <div>
-          <h2 id="film-title">CMU IMC on film</h2>
-          <p>Discover both Chiang Mai cultural trips in the CMU IMC reel.</p>
+          <h2 id="film-title">See both tours</h2>
+          <p>Hugchang &amp; On Tai Farm · 1 min 18 sec</p>
           <a class="text-link" href="https://www.facebook.com/share/r/19x6L8kcxL/" target="_blank" rel="noopener">Watch the trip reel on Facebook ↗</a>
           <h3>Nox Viola</h3>
           <a class="text-link" href="https://www.facebook.com/share/r/1E7XodDQmJ/" target="_blank" rel="noopener">Watch the event reel on Facebook ↗</a>
@@ -429,6 +429,8 @@
   <script>
     const tours = document.querySelectorAll('article.route');
     const overview = document.getElementById('route-maps');
+    const films = document.getElementById('videos');
+    const gallery = document.getElementById('gallery');
     const homeTitle = document.title;
     const backToTop = document.querySelector('footer a[href="#top"]');
 
@@ -436,13 +438,19 @@
       // Printed QR codes and existing team links use these fragment IDs.
       const target = document.getElementById(location.hash.slice(1));
       let current = target?.closest('article.route');
-      if (target?.closest('#gallery')) {
+      if (target === gallery || target === films) {
         const previous = event ? new URL(event.oldURL).hash.slice(1) : '';
         current = document.getElementById(history.state?.tour || previous)?.closest('article.route') ||
           (event ? document.querySelector('article.route:not([hidden])') : null);
         if (current) history.replaceState({ tour: current.id }, '');
       }
       for (const tour of tours) tour.hidden = tour !== current;
+      // Keep one player and avoid restarting it on jumps within the same tour.
+      if (current && films.parentElement !== current) {
+        current.querySelector('.tour-menu').after(films);
+      } else if (!current && films.parentElement !== gallery) {
+        gallery.prepend(films);
+      }
       overview.hidden = Boolean(current);
       document.title = current ? current.querySelector('.kicker').textContent + ' · CMU IMC 2026' : homeTitle;
       backToTop.href = current ? '#' + current.id : '#top';
