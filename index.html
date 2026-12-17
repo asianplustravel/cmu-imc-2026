@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#1f3b28">
   <title>Chiang Mai Day Tours · CMU IMC 2026</title>
   <link rel="icon" href="assets/imc-icon.png">
-  <link rel="stylesheet" href="guide.css?v=home-nav">
+  <link rel="stylesheet" href="guide.css?v=bus-guide">
 </head>
 <body>
   <a class="skip" href="#routes">Skip to tour routes</a>
@@ -32,8 +32,8 @@
     <section class="wrap choose" id="routes" aria-labelledby="route-heading" tabindex="-1">
       <div class="section-heading">
         <h2 id="route-heading">Find your route</h2>
-        <div class="route-resources"><a href="#route-maps" class="text-link">Travel maps</a><a href="#gallery" class="text-link">Videos</a><a href="https://photos.app.goo.gl/YLsigvRYQ8PizXnf7" class="photos-link" target="_blank" rel="noopener">Route 01 photos ↗</a>
-          <a href="https://photos.app.goo.gl/YzbuDtJfZthTS8Gm7" class="photos-link" target="_blank" rel="noopener">Route 02 photos ↗</a></div>
+        <div class="route-resources"><a href="#route-maps" class="text-link">Travel maps</a><a href="#gallery" class="text-link">Videos</a><a href="https://photos.app.goo.gl/YLsigvRYQ8PizXnf7" class="photos-link" target="_blank" rel="noopener"><span class="photo-icon" aria-hidden="true"></span>Route 01 photos ↗</a>
+          <a href="https://photos.app.goo.gl/YzbuDtJfZthTS8Gm7" class="photos-link" target="_blank" rel="noopener"><span class="photo-icon" aria-hidden="true"></span>Route 02 photos ↗</a></div>
       </div>
       <nav class="route-links" aria-label="Tour routes">
         <a href="#route-01" class="route-choice choice-01">
@@ -62,7 +62,8 @@
             <p class="kicker">Route 01 · Hugchang</p>
             <h2>Elephant Care &amp; Jungle Living Experience</h2>
             <p>Make herbal treats, feed the elephants and join them at the river.</p>
-            <a class="team-link" href="#team-01">Meet your team →</a>
+            <a class="team-link" href="#team-01">Bus &amp; team →</a>
+            <a class="help-link" href="#team-contact">Need help?</a>
           </div>
           <div class="cover-art">
             <img src="assets/cover-hugchang.jpg" alt="" width="960" height="960" loading="lazy">
@@ -74,17 +75,50 @@
           </div>
         </header>
         <nav class="tour-menu" aria-label="Route 01 shortcuts">
-          <a href="#schedule-01">Program</a>
-          <a href="#groups-01">Group A/B</a>
-          <a href="#maps-01">Maps</a>
-          <a href="https://photos.app.goo.gl/YLsigvRYQ8PizXnf7" aria-label="Route 01 Google Photos" target="_blank" rel="noopener">Photos ↗</a>
+          <a href="#routes"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M3 10 12 3l9 7v11h-6v-7H9v7H3Z"/></svg>Home</a>
+          <a href="#schedule-01"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M4 5h16v16H4z M4 10h16M8 3v4m8-4v4M8 14h8m-8 3h5"/></svg>Program</a>
+          <a href="#groups-01"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M3 20v-2a5 5 0 0 1 10 0v2 M11.5 7.5a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0ZM16 5a3 3 0 0 1 0 6m0 3a5 5 0 0 1 5 5v1"/></svg>Group A/B</a>
+          <a href="#maps-01"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M2 6l7-3 6 3 7-3v15l-7 3-6-3-7 3zM9 3v15m6-12v15"/></svg>Maps</a>
+          <a href="https://photos.app.goo.gl/YLsigvRYQ8PizXnf7" aria-label="Route 01 Google Photos" target="_blank" rel="noopener"><span class="photo-icon" aria-hidden="true"></span>Photos</a>
         </nav>
         <div class="route-layout">
           <section class="panel program" id="schedule-01" tabindex="-1" aria-labelledby="program-01">
             <h3 id="program-01">Tour program</h3>
+            <dialog class="lunch" id="lunch-01" aria-labelledby="menu-title-01">
+              <form method="dialog">
+                <div><h3 id="menu-title-01">Lunch menu · Route 01</h3>
+                <p>13:00–14:00 · Hugchang</p></div>
+                <button autofocus>Close ×</button>
+              </form>
+              <p>Main ingredients are listed below. If you have a food allergy, please check with the catering team before eating.</p>
+              <h4>Buffet dishes</h4>
+              <ol>
+                <li><strong>Steamed Jasmine Rice</strong><p>Jasmine rice</p></li>
+                <li><strong>Egg Fried Rice</strong><p>Rice, carrots, eggs, garlic, spring onions, light soy sauce, vegetable oil</p></li>
+                <li><strong>Stir-Fried Water Spinach</strong><p>Water spinach, oyster sauce, soy sauce, vegetable oil</p></li>
+                <li><strong>Stir-Fried Pumpkin with Egg</strong><p>Pumpkin, eggs, garlic, Thai basil, red spur chillies, light soy sauce, oyster sauce, vegetable oil</p></li>
+                <li><strong>Stir-Fried Chicken with Onions</strong><p>Chicken, onions, tri-colour bell peppers, garlic, spring onions, soy sauce, oyster sauce, vegetable oil</p></li>
+                <li><strong>Tom Yum Chicken Soup</strong><p>Chicken, mushrooms, lemongrass, galangal, makrut lime leaves, chillies, lime, fish sauce, broth</p></li>
+                <li><strong>Clear Vegetable Soup with Soft Tofu</strong><p>Soft tofu, napa cabbage, carrots, spring onions, garlic, pepper, light soy sauce, broth</p></li>
+                <li><strong>Crispy Vegetable Spring Rolls</strong><p>Spring roll wrappers, glass noodles, cabbage, carrots, seasoning, vegetable oil</p></li>
+                <li><strong>Fried Chicken</strong><p>Chicken, crispy batter mix, garlic, pepper, seasoning, vegetable oil</p></li>
+                <li><strong>Pad Thai with Egg and Tofu</strong><p>Rice noodles, eggs, tofu, bean sprouts, garlic chives, tamarind juice, palm sugar, fish sauce</p></li>
+                <li><strong>Northern Thai Green Chilli Dip</strong><p>Green chillies, shallots, garlic, salt</p></li>
+                <li><strong>Chicken and Tomato Chilli Dip</strong><p>Minced chicken, tomatoes, dried chillies, shallots, garlic, shrimp paste, fish sauce</p></li>
+                <li><strong>Thai Green Papaya Salad</strong><p>Green papaya, tomatoes, long beans, chillies, garlic, lime, palm sugar, peanuts, dried shrimp</p></li>
+                <li><strong>Seasonal Fruit</strong><p>Watermelon and guava</p></li>
+                <li><strong>Salad Bar</strong><p>Fresh salad greens with a choice of three dressings</p></li>
+              </ol>
+              <h4>Salad dressings</h4>
+              <ol type="A">
+                <li><strong>Mayonnaise</strong><p>Egg yolks, vegetable oil, vinegar, sugar, salt, mustard</p></li>
+                <li><strong>Thousand Island</strong><p>Mayonnaise, tomato ketchup, pickled cucumbers, vinegar, seasoning</p></li>
+                <li><strong>Balsamic Dressing</strong><p>Balsamic vinegar, olive oil, sugar, salt, pepper</p></li>
+              </ol>
+            </dialog>
             <ol class="timeline">
               <li><time>12:00</time><span>Depart from Chiang Mai University</span></li>
-              <li><time>13:00</time><span>Thai and international buffet lunch</span></li>
+              <li><time>13:00</time><div>Thai and international buffet lunch<button type="button" class="lunch-open" aria-haspopup="dialog" aria-controls="lunch-01">Lunch menu</button></div></li>
               <li><time>14:00</time><span>Depart for Hugchang Elephant Care Center</span></li>
               <li><time>14:30</time><span>Elephant care activities begin</span></li>
               <li><time>16:30</time><span>Depart for the hotel</span></li>
@@ -177,7 +211,26 @@
           </section>
         </div>
         <section class="team panel" id="team-01" aria-labelledby="team-heading-01" tabindex="-1">
-          <h3 id="team-heading-01">Meet your team · Route 01</h3>
+          <h3 id="team-heading-01">Find your bus · Route 01</h3>
+          <p>Choose your bus number. Match the sign on the windshield with the one your guide holds.</p>
+          <div class="bus-picker" role="group" aria-label="Route 01 bus signs">
+            <button type="button" data-sign="1" aria-pressed="true">Bus 1 <span>Lily</span></button>
+            <button type="button" data-sign="2" aria-pressed="false">Bus 2 <span>Jan</span></button>
+            <button type="button" data-sign="3" aria-pressed="false">Bus 3 <span>Noi</span></button>
+          </div>
+          <div class="bus-example">
+            <figure>
+              <div class="coach"><img src="assets/coach-example.png" alt="" width="1566" height="1044" loading="lazy">
+                <img class="windshield" src="assets/coach-sign-1.jpg" alt="" width="720" height="504" loading="lazy">
+              </div>
+              <figcaption>Windshield sign · Example</figcaption>
+            </figure>
+            <figure>
+              <div class="handheld"><img src="assets/coach-sign-1.jpg" width="720" height="504" loading="lazy" alt="Route 01 · Bus 1"></div>
+              <figcaption aria-live="polite">Bus 1 · Lily’s sign</figcaption>
+            </figure>
+          </div>
+          <h4>Meet your team</h4>
           <ul class="team-list">
             <li>
               <span class="team-portrait"><img src="assets/team-01.png" alt="" loading="lazy" decoding="async" width="1920" height="1080"></span>
@@ -238,7 +291,8 @@
             <p class="kicker">Route 02 · On Tai</p>
             <h2>On Tai Cultural Village &amp; Local Living Experience</h2>
             <p>Try natural tie-dye and toss rice seedlings into the paddy at On Tai Farm.</p>
-            <a class="team-link" href="#team-02">Meet your team →</a>
+            <a class="team-link" href="#team-02">Bus &amp; team →</a>
+            <a class="help-link" href="#team-contact">Need help?</a>
           </div>
           <div class="cover-art">
             <img src="assets/cover-on-tai.jpg" alt="" width="960" height="960" loading="lazy">
@@ -250,10 +304,11 @@
           </div>
         </header>
         <nav class="tour-menu" aria-label="Route 02 shortcuts">
-          <a href="#schedule-02">Program</a>
-          <a href="#groups-02">Group A/B</a>
-          <a href="#maps-02">Maps</a>
-          <a href="https://photos.app.goo.gl/YzbuDtJfZthTS8Gm7" aria-label="Route 02 Google Photos" target="_blank" rel="noopener">Photos ↗</a>
+          <a href="#routes"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M3 10 12 3l9 7v11h-6v-7H9v7H3Z"/></svg>Home</a>
+          <a href="#schedule-02"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M4 5h16v16H4z M4 10h16M8 3v4m8-4v4M8 14h8m-8 3h5"/></svg>Program</a>
+          <a href="#groups-02"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M3 20v-2a5 5 0 0 1 10 0v2 M11.5 7.5a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0ZM16 5a3 3 0 0 1 0 6m0 3a5 5 0 0 1 5 5v1"/></svg>Group A/B</a>
+          <a href="#maps-02"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M2 6l7-3 6 3 7-3v15l-7 3-6-3-7 3zM9 3v15m6-12v15"/></svg>Maps</a>
+          <a href="https://photos.app.goo.gl/YzbuDtJfZthTS8Gm7" aria-label="Route 02 Google Photos" target="_blank" rel="noopener"><span class="photo-icon" aria-hidden="true"></span>Photos</a>
         </nav>
         <section class="films panel" id="videos-02" tabindex="-1" aria-labelledby="film-title-02">
           <a class="reel-preview" href="https://www.facebook.com/reel/1064487879857157" target="_blank" rel="noopener" aria-label="Watch the On Tai Village vlog on Facebook">
@@ -268,9 +323,49 @@
         <div class="route-layout">
           <section class="panel program" id="schedule-02" tabindex="-1" aria-labelledby="program-02">
             <h3 id="program-02">Tour program</h3>
+            <dialog class="lunch" id="lunch-02" aria-labelledby="menu-title-02">
+              <form method="dialog">
+                <div><h3 id="menu-title-02">Lunch menu · Route 02</h3>
+                <p>13:00–14:00 · On Tai Farm</p></div>
+                <button autofocus>Close ×</button>
+              </form>
+
+              <h4>Thai set lunch</h4>
+              <ol>
+                <li><strong>Northern Thai Pork Larb</strong></li>
+                <li><strong>Butsaba Song Khrueang</strong></li>
+                <li><strong>Winter Melon Soup with Shiitake Mushrooms and Minced Chicken</strong></li>
+                <li><strong>Nam Prik Ong with Organic Vegetables</strong></li>
+                <li><strong>Stir-Fried Chiang Da Leaves with Egg</strong></li>
+                <li><strong>Fried Red Tilapia with Tamarind Sauce</strong></li>
+                <li><strong>Steamed Rice</strong></li>
+                <li><strong>Fruit</strong></li>
+                <li><strong>Drinking Water</strong></li>
+              </ol>
+              <h4>Option 2 · Northern Thai Khantoke</h4>
+              <ol>
+                <li><strong>Northern Thai Beef Larb</strong></li>
+                <li><strong>Beef Nam Prik Ong</strong></li>
+                <li><strong>Northern Thai Beef Curry (Gaeng Om)</strong></li>
+                <li><strong>Northern Thai Beef Sausage (Sai Ua)</strong></li>
+                <li><strong>Northern Thai Green Chilli Dip</strong></li>
+                <li><strong>Nang Pong (Crispy Skin)</strong></li>
+                <li><strong>Sticky Rice or Steamed Rice</strong></li>
+              </ol>
+              <h4>Special meal</h4>
+              <ol>
+                <li><strong>Vegetarian meal</strong></li>
+              </ol>
+              <h4>Snacks and drinks</h4>
+              <ol>
+                <li><strong>Khanom Sot Sai with Young Coconut Filling</strong></li>
+                <li><strong>Khai Hong with Bean Filling</strong></li>
+                <li><strong>Roselle Drink</strong></li>
+              </ol>
+            </dialog>
             <ol class="timeline">
               <li><time>12:00</time><span>Depart from Chiang Mai University</span></li>
-              <li><time>13:00</time><span>Thai set lunch</span></li>
+              <li><time>13:00</time><div>Thai set lunch<button type="button" class="lunch-open" aria-haspopup="dialog" aria-controls="lunch-02">Lunch menu</button></div></li>
               <li><time>14:00</time><span>Depart for On Tai Cultural Village</span></li>
               <li><time>14:30</time><span>Meet the local team and join the activity briefing</span></li>
               <li><time>16:30</time><span>Depart for the hotel</span></li>
@@ -325,7 +420,25 @@
           </section>
         </div>
         <section class="team panel" id="team-02" aria-labelledby="team-heading-02" tabindex="-1">
-          <h3 id="team-heading-02">Meet your team · Route 02</h3>
+          <h3 id="team-heading-02">Find your bus · Route 02</h3>
+          <p>Choose your bus number. Match the sign on the windshield with the one your guide holds.</p>
+          <div class="bus-picker" role="group" aria-label="Route 02 bus signs">
+            <button type="button" data-sign="4" aria-pressed="true">Bus 1 <span>Mag</span></button>
+            <button type="button" data-sign="5" aria-pressed="false">Bus 2 <span>Lynda</span></button>
+          </div>
+          <div class="bus-example">
+            <figure>
+              <div class="coach"><img src="assets/coach-example.png" alt="" width="1566" height="1044" loading="lazy">
+                <img class="windshield" src="assets/coach-sign-4.jpg" alt="" width="720" height="504" loading="lazy">
+              </div>
+              <figcaption>Windshield sign · Example</figcaption>
+            </figure>
+            <figure>
+              <div class="handheld"><img src="assets/coach-sign-4.jpg" width="720" height="504" loading="lazy" alt="Route 02 · Bus 1"></div>
+              <figcaption aria-live="polite">Bus 1 · Mag’s sign</figcaption>
+            </figure>
+          </div>
+          <h4>Meet your team</h4>
           <ul class="team-list">
             <li>
               <span class="team-portrait"><img src="assets/team-02.png" alt="" loading="lazy" decoding="async" width="1920" height="1080"></span>
@@ -415,11 +528,11 @@
       </div>
       <div class="footer-connect">
         <h2>Connect With Us</h2>
+        <a class="button team-contact" id="team-contact" href="https://wa.me/message/EOUIMMHVPNECG1" target="_blank" rel="noopener"><img src="assets/whatsapp.svg" width="21" height="21" alt="">Contact team on WhatsApp ↗</a>
         <div class="footer-actions">
           <nav class="social-links" aria-label="Asian Plus Travel social channels">
             <a href="https://www.facebook.com/AsianPlusTravel" aria-label="Facebook"><img src="assets/facebook.svg" width="19" height="19" alt=""></a>
             <a href="https://www.youtube.com/@asianplustravelservice" aria-label="YouTube"><img src="assets/youtube.svg" width="19" height="19" alt=""></a>
-            <a href="https://wa.me/message/EOUIMMHVPNECG1" aria-label="WhatsApp"><img src="assets/whatsapp.svg" width="19" height="19" alt=""></a>
           </nav>
           <a href="#routes" class="home-button">Home</a>
           <a href="#top" class="text-link">Back to top</a>
@@ -435,6 +548,16 @@
     const pair = gallery.querySelector('.video-pair');
     const homeTitle = document.title;
     const backToTop = document.querySelector('footer a[href="#top"]');
+
+    // Keep the printed route fragment while moving to the shared footer.
+    for (const link of document.querySelectorAll('.help-link')) {
+      link.addEventListener('click', event => {
+        event.preventDefault();
+        const contact = document.getElementById('team-contact');
+        contact.focus({ preventScroll: true });
+        contact.scrollIntoView({ block: 'center' });
+      });
+    }
 
     function showRoute(event) {
       // Printed QR codes and existing team links use these fragment IDs.
@@ -467,32 +590,37 @@
       }
     }
 
-    // Use Chiang Mai time even when a visitor's phone is set to another zone.
-    const localClock = new Intl.DateTimeFormat('en-GB', {
-      timeZone: 'Asia/Bangkok', day: '2-digit', month: '2-digit', year: 'numeric',
-      hour: '2-digit', minute: '2-digit', hourCycle: 'h23'
-    });
-
-    function markCurrentActivity() {
-      const parts = Object.fromEntries(localClock.formatToParts(new Date()).map(part => [part.type, part.value]));
-      const eventDay = parts.year + '-' + parts.month + '-' + parts.day === '2026-12-20';
-      const now = parts.hour + ':' + parts.minute;
-      for (const row of document.querySelectorAll('.timeline li, .group-result li')) {
-        const [start, finish] = row.firstElementChild.textContent.split('–');
-        const end = finish || row.nextElementSibling?.firstElementChild.textContent;
-        if (eventDay && start <= now && now < end) row.setAttribute('aria-current', 'time');
-        else row.removeAttribute('aria-current');
-      }
-    }
-
     for (const picker of document.querySelectorAll('.group-picker')) {
       picker.addEventListener('change', () => {
         picker.closest('.rotations').scrollIntoView({ block: 'start', behavior: 'instant' });
       });
     }
 
-    markCurrentActivity();
-    setInterval(markCurrentActivity, 15000);
+
+    for (const button of document.querySelectorAll('.lunch-open')) {
+      const menu = document.getElementById(button.getAttribute('aria-controls'));
+      button.addEventListener('click', () => {
+        menu.showModal();
+        menu.scrollTop = 0;
+      });
+      window.addEventListener('hashchange', () => menu.close());
+    }
+
+    for (const team of document.querySelectorAll('.team')) {
+      const buttons = team.querySelectorAll('.bus-picker button');
+      buttons.forEach((button, index) => {
+        button.addEventListener('click', () => {
+          buttons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+          const sign = 'assets/coach-sign-' + button.dataset.sign + '.jpg';
+          const label = 'Bus ' + (index + 1);
+          const handheld = team.querySelector('.handheld img');
+          team.querySelector('.windshield').src = handheld.src = sign;
+          handheld.alt = 'Route ' + team.id.slice(-2) + ' · ' + label;
+          team.querySelector('.bus-example figure:last-child figcaption').textContent =
+            label + ' · ' + button.querySelector('span').textContent + '’s sign';
+        });
+      });
+    }
     showRoute();
     window.addEventListener('hashchange', showRoute);
   </script>
