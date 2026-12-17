@@ -80,6 +80,31 @@ h3 { font-size: clamp(1.45rem, 2.5vw, 1.85rem); }
 .route, .rotations, .gallery, #routes { scroll-margin-top: 1rem; }
 .route { --accent: #704524; --tint: #f2e2c6; margin-bottom: clamp(1.65rem,5vw,3.2rem); }
 .route-02 { --accent: #355b3f; --tint: #e2ecd7; }
+.route-tabs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .3rem;
+  padding: .3rem;
+  border: 1px solid var(--edge);
+  border-radius: 1.1rem;
+  background: var(--paper);
+}
+.route-tabs a {
+  display: grid;
+  place-content: center;
+  text-align: center;
+  min-height: 3.65rem;
+  border-radius: .85rem;
+  text-decoration: none;
+  font: bold clamp(1rem, 3vw, 1.25rem)/1.25 Georgia, serif;
+}
+.route-tabs span {
+  font: 700 .78rem/1.4 system-ui, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+}
+.route-tabs a:hover { background: var(--cream); }
+.route-tabs [aria-current="page"] { color: var(--paper); background: var(--accent); }
 .route-bar {
   display: flex;
   align-items: center;
