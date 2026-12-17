@@ -203,10 +203,22 @@ h3 { font-size: clamp(1.45rem, 2.5vw, 1.85rem); }
 .lunch::backdrop { background: #102417a8; }
 body:has(.lunch[open]) { overflow: hidden; }
 .lunch form {
-  position: sticky; top: 0; display: flex; align-items: center; gap: .5rem;
+  position: sticky; top: 0; display: grid; grid-template-columns: 1fr auto; align-items: center; gap: .5rem;
   justify-content: space-between; margin: 0 -1rem .8rem; padding: .85rem 1rem; background: var(--cover-start);
 }
-.lunch form button { flex: none; }
+.lunch [role="tablist"] {
+  grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr;
+  padding: .2rem; background: var(--paper); border-radius: .9rem;
+}
+.lunch [role="tab"] { padding: .3rem; font-size: .94rem; }
+.lunch [aria-selected="false"] { color: var(--accent); background: transparent; }
+.lunch { overflow-anchor: none; }
+.lunch:lang(th) { font-family: system-ui, sans-serif; line-height: 1.65; }
+.lunch:lang(th) h3 { text-wrap: initial; }
+.lunch:lang(th) :is(h3,h4) { font-family: inherit; line-height: 1.4; }
+@media (max-height: 32rem) {
+  .lunch form { position: static; }
+}
 .lunch h3 { font-size: 1.2rem; }
 .lunch h4 { font: bold 1.15rem Georgia, serif; color: var(--accent); margin: 1rem 0 .25rem; }
 .lunch ol { padding-left: 1.6rem; margin: 0; }

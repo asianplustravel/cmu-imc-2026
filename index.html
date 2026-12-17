@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#1f3b28">
   <title>Chiang Mai Day Tours · CMU IMC 2026</title>
   <link rel="icon" href="assets/imc-icon.png">
-  <link rel="stylesheet" href="guide.css?v=small-windshield">
+  <link rel="stylesheet" href="guide.css?v=menu-languages">
 </head>
 <body>
   <a class="skip" href="#routes">Skip to tour routes</a>
@@ -86,35 +86,68 @@
             <h3 id="program-01">Tour program</h3>
             <dialog class="lunch" id="lunch-01" aria-labelledby="menu-title-01">
               <form method="dialog">
-                <div><h3 id="menu-title-01">Lunch menu · Route 01</h3>
-                <p>13:00–14:00 · Hugchang</p></div>
-                <button autofocus>Close ×</button>
+                <div><h3 data-th="เมนูอาหาร · เส้นทาง 01" id="menu-title-01">Lunch menu · Route 01</h3>
+                <p data-th="13:00–14:00 น. · ฮักช้าง">13:00–14:00 · Hugchang</p></div>
+                <button autofocus data-th="ปิด ×">Close ×</button>
+                <div role="tablist" aria-label="Menu language / ภาษาเมนู">
+                  <button type="button" role="tab" id="tab-01-en" aria-controls="dishes-01-en" aria-selected="true" lang="en">EN · English</button>
+                  <button type="button" role="tab" id="tab-01-th" aria-controls="dishes-01-th" aria-selected="false" tabindex="-1" lang="th">TH · ไทย</button>
+                </div>
               </form>
-              <p>Main ingredients are listed below. If you have a food allergy, please check with the catering team before eating.</p>
-              <h4>Buffet dishes</h4>
-              <ol>
-                <li><strong>Steamed Jasmine Rice</strong><p>Jasmine rice</p></li>
-                <li><strong>Egg Fried Rice</strong><p>Rice, carrots, eggs, garlic, spring onions, light soy sauce, vegetable oil</p></li>
-                <li><strong>Stir-Fried Water Spinach</strong><p>Water spinach, oyster sauce, soy sauce, vegetable oil</p></li>
-                <li><strong>Stir-Fried Pumpkin with Egg</strong><p>Pumpkin, eggs, garlic, Thai basil, red spur chillies, light soy sauce, oyster sauce, vegetable oil</p></li>
-                <li><strong>Stir-Fried Chicken with Onions</strong><p>Chicken, onions, tri-colour bell peppers, garlic, spring onions, soy sauce, oyster sauce, vegetable oil</p></li>
-                <li><strong>Tom Yum Chicken Soup</strong><p>Chicken, mushrooms, lemongrass, galangal, makrut lime leaves, chillies, lime, fish sauce, broth</p></li>
-                <li><strong>Clear Vegetable Soup with Soft Tofu</strong><p>Soft tofu, napa cabbage, carrots, spring onions, garlic, pepper, light soy sauce, broth</p></li>
-                <li><strong>Crispy Vegetable Spring Rolls</strong><p>Spring roll wrappers, glass noodles, cabbage, carrots, seasoning, vegetable oil</p></li>
-                <li><strong>Fried Chicken</strong><p>Chicken, crispy batter mix, garlic, pepper, seasoning, vegetable oil</p></li>
-                <li><strong>Pad Thai with Egg and Tofu</strong><p>Rice noodles, eggs, tofu, bean sprouts, garlic chives, tamarind juice, palm sugar, fish sauce</p></li>
-                <li><strong>Northern Thai Green Chilli Dip</strong><p>Green chillies, shallots, garlic, salt</p></li>
-                <li><strong>Chicken and Tomato Chilli Dip</strong><p>Minced chicken, tomatoes, dried chillies, shallots, garlic, shrimp paste, fish sauce</p></li>
-                <li><strong>Thai Green Papaya Salad</strong><p>Green papaya, tomatoes, long beans, chillies, garlic, lime, palm sugar, peanuts, dried shrimp</p></li>
-                <li><strong>Seasonal Fruit</strong><p>Watermelon and guava</p></li>
-                <li><strong>Salad Bar</strong><p>Fresh salad greens with a choice of three dressings</p></li>
-              </ol>
-              <h4>Salad dressings</h4>
-              <ol type="A">
-                <li><strong>Mayonnaise</strong><p>Egg yolks, vegetable oil, vinegar, sugar, salt, mustard</p></li>
-                <li><strong>Thousand Island</strong><p>Mayonnaise, tomato ketchup, pickled cucumbers, vinegar, seasoning</p></li>
-                <li><strong>Balsamic Dressing</strong><p>Balsamic vinegar, olive oil, sugar, salt, pepper</p></li>
-              </ol>
+              <div role="tabpanel" lang="en" id="dishes-01-en" aria-labelledby="tab-01-en" tabindex="0">
+                <p>Main ingredients are listed below. If you have a food allergy, please check with the catering team before eating.</p>
+                <h4>Buffet dishes</h4>
+                <ol>
+                  <li><strong>Steamed Jasmine Rice</strong><p>Jasmine rice</p></li>
+                  <li><strong>Egg Fried Rice</strong><p>Rice, carrots, eggs, garlic, spring onions, light soy sauce, vegetable oil</p></li>
+                  <li><strong>Stir-Fried Water Spinach</strong><p>Water spinach, oyster sauce, soy sauce, vegetable oil</p></li>
+                  <li><strong>Stir-Fried Pumpkin with Egg</strong><p>Pumpkin, eggs, garlic, Thai basil, red spur chillies, light soy sauce, oyster sauce, vegetable oil</p></li>
+                  <li><strong>Stir-Fried Chicken with Onions</strong><p>Chicken, onions, tri-colour bell peppers, garlic, spring onions, soy sauce, oyster sauce, vegetable oil</p></li>
+                  <li><strong>Tom Yum Chicken Soup</strong><p>Chicken, mushrooms, lemongrass, galangal, makrut lime leaves, chillies, lime, fish sauce, broth</p></li>
+                  <li><strong>Clear Vegetable Soup with Soft Tofu</strong><p>Soft tofu, napa cabbage, carrots, spring onions, garlic, pepper, light soy sauce, broth</p></li>
+                  <li><strong>Crispy Vegetable Spring Rolls</strong><p>Spring roll wrappers, glass noodles, cabbage, carrots, seasoning, vegetable oil</p></li>
+                  <li><strong>Fried Chicken</strong><p>Chicken, crispy batter mix, garlic, pepper, seasoning, vegetable oil</p></li>
+                  <li><strong>Pad Thai with Egg and Tofu</strong><p>Rice noodles, eggs, tofu, bean sprouts, garlic chives, tamarind juice, palm sugar, fish sauce</p></li>
+                  <li><strong>Northern Thai Green Chilli Dip</strong><p>Green chillies, shallots, garlic, salt</p></li>
+                  <li><strong>Chicken and Tomato Chilli Dip</strong><p>Minced chicken, tomatoes, dried chillies, shallots, garlic, shrimp paste, fish sauce</p></li>
+                  <li><strong>Thai Green Papaya Salad</strong><p>Green papaya, tomatoes, long beans, chillies, garlic, lime, palm sugar, peanuts, dried shrimp</p></li>
+                  <li><strong>Seasonal Fruit</strong><p>Watermelon and guava</p></li>
+                  <li><strong>Salad Bar</strong><p>Fresh salad greens with a choice of three dressings</p></li>
+                </ol>
+                <h4>Salad dressings</h4>
+                <ol type="A">
+                  <li><strong>Mayonnaise</strong><p>Egg yolks, vegetable oil, vinegar, sugar, salt, mustard</p></li>
+                  <li><strong>Thousand Island</strong><p>Mayonnaise, tomato ketchup, pickled cucumbers, vinegar, seasoning</p></li>
+                  <li><strong>Balsamic Dressing</strong><p>Balsamic vinegar, olive oil, sugar, salt, pepper</p></li>
+                </ol>
+              </div>
+              <div role="tabpanel" lang="th" id="dishes-01-th" aria-labelledby="tab-01-th" tabindex="0" hidden>
+                <p>รายการด้านล่างแสดงส่วนประกอบหลัก หากคุณแพ้อาหาร โปรดสอบถามทีมจัดเลี้ยงก่อนรับประทาน</p>
+                <h4>รายการอาหาร</h4>
+                <ol>
+                  <li><strong>ข้าวหอมมะลิ</strong><p>ข้าวหอมมะลิ</p></li>
+                  <li><strong>ข้าวผัดไข่</strong><p>ข้าวสวย แครอท ไข่ไก่ กระเทียม ต้นหอม ซีอิ๊วขาว น้ำมันพืช</p></li>
+                  <li><strong>ผัดผักบุ้ง</strong><p>ผักบุ้ง น้ำมันหอย ซีอิ๊ว น้ำมันพืช</p></li>
+                  <li><strong>ผัดฟักทองใส่ไข่</strong><p>ฟักทอง ไข่ไก่ กระเทียม ใบโหระพา พริกชี้ฟ้าแดง ซีอิ๊วขาว น้ำมันหอย น้ำมันพืช</p></li>
+                  <li><strong>ไก่ผัดหอมใหญ่</strong><p>เนื้อไก่ หอมหัวใหญ่ พริกหวานสามสี กระเทียม ต้นหอม ซีอิ๊ว น้ำมันหอย น้ำมันพืช</p></li>
+                  <li><strong>ต้มยำไก่</strong><p>เนื้อไก่ เห็ด ตะไคร้ ข่า ใบมะกรูด พริก มะนาว น้ำปลา น้ำซุป</p></li>
+                  <li><strong>แกงจืดผักเต้าหู้อ่อน</strong><p>เต้าหู้อ่อน ผักกาดขาว แครอท ต้นหอม กระเทียม พริกไทย ซีอิ๊วขาว น้ำซุป</p></li>
+                  <li><strong>ปอเปี๊ยะทอดไส้วุ้นเส้นและผัก</strong><p>แผ่นปอเปี๊ยะ วุ้นเส้น กะหล่ำปลี แครอท เครื่องปรุงรส น้ำมันพืช</p></li>
+                  <li><strong>ไก่ทอด</strong><p>เนื้อไก่ แป้งทอดกรอบ กระเทียม พริกไทย เครื่องปรุงรส น้ำมันพืช</p></li>
+                  <li><strong>ผัดไทยใส่ไข่และเต้าหู้</strong><p>เส้นจันท์ ไข่ไก่ เต้าหู้ ถั่วงอก กุยช่าย น้ำมะขาม น้ำตาลปี๊บ น้ำปลา</p></li>
+                  <li><strong>น้ำพริกหนุ่ม</strong><p>พริกหนุ่ม หอมแดง กระเทียม เกลือ</p></li>
+                  <li><strong>น้ำพริกอ่องไก่</strong><p>ไก่สับ มะเขือเทศ พริกแห้ง หอมแดง กระเทียม กะปิ น้ำปลา</p></li>
+                  <li><strong>ส้มตำไทย</strong><p>มะละกอดิบ มะเขือเทศ ถั่วฝักยาว พริก กระเทียม มะนาว น้ำตาลปี๊บ ถั่วลิสง กุ้งแห้ง</p></li>
+                  <li><strong>ผลไม้ตามฤดูกาล</strong><p>แตงโม ฝรั่ง</p></li>
+                  <li><strong>สลัดบาร์</strong><p>ผักสลัดสด เสิร์ฟพร้อมน้ำสลัด 3 ชนิด</p></li>
+                </ol>
+                <h4>น้ำสลัด 3 ชนิด</h4>
+                <ol type="A">
+                  <li><strong>มายองเนส</strong><p>ไข่แดง น้ำมันพืช น้ำส้มสายชู น้ำตาล เกลือ มัสตาร์ด</p></li>
+                  <li><strong>เทาซันด์ไอส์แลนด์</strong><p>มายองเนส ซอสมะเขือเทศ แตงกวาดอง น้ำส้มสายชู เครื่องปรุงรส</p></li>
+                  <li><strong>บัลซามิก</strong><p>น้ำส้มสายชูบัลซามิก น้ำมันมะกอก น้ำตาล เกลือ พริกไทย</p></li>
+                </ol>
+              </div>
             </dialog>
             <ol class="timeline">
               <li><time>12:00</time><span>Depart from Chiang Mai University</span></li>
@@ -325,43 +358,82 @@
             <h3 id="program-02">Tour program</h3>
             <dialog class="lunch" id="lunch-02" aria-labelledby="menu-title-02">
               <form method="dialog">
-                <div><h3 id="menu-title-02">Lunch menu · Route 02</h3>
-                <p>13:00–14:00 · On Tai Farm</p></div>
-                <button autofocus>Close ×</button>
+                <div><h3 data-th="เมนูอาหาร · เส้นทาง 02" id="menu-title-02">Lunch menu · Route 02</h3>
+                <p data-th="13:00–14:00 น. · ออนใต้ฟาร์ม">13:00–14:00 · On Tai Farm</p></div>
+                <button autofocus data-th="ปิด ×">Close ×</button>
+                <div role="tablist" aria-label="Menu language / ภาษาเมนู">
+                  <button type="button" role="tab" id="tab-02-en" aria-controls="dishes-02-en" aria-selected="true" lang="en">EN · English</button>
+                  <button type="button" role="tab" id="tab-02-th" aria-controls="dishes-02-th" aria-selected="false" tabindex="-1" lang="th">TH · ไทย</button>
+                </div>
               </form>
-
-              <h4>Thai set lunch</h4>
-              <ol>
-                <li><strong>Northern Thai Pork Larb</strong></li>
-                <li><strong>Butsaba Song Khrueang</strong></li>
-                <li><strong>Winter Melon Soup with Shiitake Mushrooms and Minced Chicken</strong></li>
-                <li><strong>Nam Prik Ong with Organic Vegetables</strong></li>
-                <li><strong>Stir-Fried Chiang Da Leaves with Egg</strong></li>
-                <li><strong>Fried Red Tilapia with Tamarind Sauce</strong></li>
-                <li><strong>Steamed Rice</strong></li>
-                <li><strong>Fruit</strong></li>
-                <li><strong>Drinking Water</strong></li>
-              </ol>
-              <h4>Option 2 · Northern Thai Khantoke</h4>
-              <ol>
-                <li><strong>Northern Thai Beef Larb</strong></li>
-                <li><strong>Beef Nam Prik Ong</strong></li>
-                <li><strong>Northern Thai Beef Curry (Gaeng Om)</strong></li>
-                <li><strong>Northern Thai Beef Sausage (Sai Ua)</strong></li>
-                <li><strong>Northern Thai Green Chilli Dip</strong></li>
-                <li><strong>Nang Pong (Crispy Skin)</strong></li>
-                <li><strong>Sticky Rice or Steamed Rice</strong></li>
-              </ol>
-              <h4>Special meal</h4>
-              <ol>
-                <li><strong>Vegetarian meal</strong></li>
-              </ol>
-              <h4>Snacks and drinks</h4>
-              <ol>
-                <li><strong>Khanom Sot Sai with Young Coconut Filling</strong></li>
-                <li><strong>Khai Hong with Bean Filling</strong></li>
-                <li><strong>Roselle Drink</strong></li>
-              </ol>
+              <div role="tabpanel" lang="en" id="dishes-02-en" aria-labelledby="tab-02-en" tabindex="0">
+                <h4>Thai set lunch</h4>
+                <ol>
+                  <li><strong>Northern Thai Pork Larb</strong></li>
+                  <li><strong>Butsaba Song Khrueang</strong></li>
+                  <li><strong>Winter Melon Soup with Shiitake Mushrooms and Minced Chicken</strong></li>
+                  <li><strong>Nam Prik Ong with Organic Vegetables</strong></li>
+                  <li><strong>Stir-Fried Chiang Da Leaves with Egg</strong></li>
+                  <li><strong>Fried Red Tilapia with Tamarind Sauce</strong></li>
+                  <li><strong>Steamed Rice</strong></li>
+                  <li><strong>Fruit</strong></li>
+                  <li><strong>Drinking Water</strong></li>
+                </ol>
+                <h4>Option 2 · Northern Thai Khantoke</h4>
+                <ol>
+                  <li><strong>Northern Thai Beef Larb</strong></li>
+                  <li><strong>Beef Nam Prik Ong</strong></li>
+                  <li><strong>Northern Thai Beef Curry (Gaeng Om)</strong></li>
+                  <li><strong>Northern Thai Beef Sausage (Sai Ua)</strong></li>
+                  <li><strong>Northern Thai Green Chilli Dip</strong></li>
+                  <li><strong>Nang Pong (Crispy Skin)</strong></li>
+                  <li><strong>Sticky Rice or Steamed Rice</strong></li>
+                </ol>
+                <h4>Special meal</h4>
+                <ol>
+                  <li><strong>Vegetarian meal</strong></li>
+                </ol>
+                <h4>Snacks and drinks</h4>
+                <ol>
+                  <li><strong>Khanom Sot Sai with Young Coconut Filling</strong></li>
+                  <li><strong>Khai Hong with Bean Filling</strong></li>
+                  <li><strong>Roselle Drink</strong></li>
+                </ol>
+              </div>
+              <div role="tabpanel" lang="th" id="dishes-02-th" aria-labelledby="tab-02-th" tabindex="0" hidden>
+                <h4>อาหารกลางวัน</h4>
+                <ol>
+                  <li><strong>ลาบหมูคั่ว</strong></li>
+                  <li><strong>บุษบาทรงเครื่อง</strong></li>
+                  <li><strong>ตุ๋นฟักเขียวเห็ดหอมไก่บะช่อ</strong></li>
+                  <li><strong>น้ำพริกอ่องผักออร์แกนิก</strong></li>
+                  <li><strong>ผักเชียงดาผัดไข่</strong></li>
+                  <li><strong>ปลาทับทิมทอดราดซอสมะขาม</strong></li>
+                  <li><strong>ข้าวสวย</strong></li>
+                  <li><strong>ผลไม้</strong></li>
+                  <li><strong>น้ำเปล่า</strong></li>
+                </ol>
+                <h4>ชุดขันโตกเหนือ · ตัวเลือกที่ 2</h4>
+                <ol>
+                  <li><strong>ลาบคั่วเนื้อ</strong></li>
+                  <li><strong>น้ำพริกอ่องเนื้อ</strong></li>
+                  <li><strong>แกงอ่อมเนื้อ</strong></li>
+                  <li><strong>ไส้อั่วเนื้อ</strong></li>
+                  <li><strong>น้ำพริกหนุ่ม</strong></li>
+                  <li><strong>หนังปอง</strong></li>
+                  <li><strong>ข้าวเหนียวหรือข้าวสวย</strong></li>
+                </ol>
+                <h4>อาหารพิเศษ</h4>
+                <ol>
+                  <li><strong>อาหารมังสวิรัติ</strong></li>
+                </ol>
+                <h4>ขนมและเครื่องดื่ม</h4>
+                <ol>
+                  <li><strong>ขนมสอดไส้ไส้มะพร้าวอ่อน</strong></li>
+                  <li><strong>ขนมไข่หงส์ไส้ถั่ว</strong></li>
+                  <li><strong>น้ำกระเจี๊ยบแดง</strong></li>
+                </ol>
+              </div>
             </dialog>
             <ol class="timeline">
               <li><time>12:00</time><span>Depart from Chiang Mai University</span></li>
@@ -597,9 +669,56 @@
     }
 
 
+    const languageKey = 'cmu-imc-2026.lunchLanguage';
+    let lunchLanguage = 'en';
+    try {
+      if (localStorage.getItem(languageKey) === 'th') lunchLanguage = 'th';
+    } catch { /* Keep the preference in memory if storage is disabled. */ }
+
     for (const button of document.querySelectorAll('.lunch-open')) {
       const menu = document.getElementById(button.getAttribute('aria-controls'));
+      const tabs = [...menu.querySelectorAll('[role="tab"]')];
+      const labels = menu.querySelectorAll('[data-th]');
+      for (const label of labels) label.dataset.en = label.textContent;
+
+      function selectLanguage(lang) {
+        // Keep the first visible dish in view when comparing translations.
+        const header = menu.querySelector('form');
+        const top = header.getBoundingClientRect().bottom;
+        const dishes = [...menu.querySelectorAll('[role="tabpanel"]:not([hidden]) li')];
+        const index = menu.open && menu.scrollTop > 1 ? dishes.findIndex(d => d.getBoundingClientRect().bottom > top) : -1;
+        menu.lang = lang;
+        for (const label of labels) label.textContent = label.dataset[lang];
+        for (const tab of tabs) {
+          const active = tab.lang === lang;
+          tab.setAttribute('aria-selected', String(active));
+          tab.tabIndex = active ? 0 : -1;
+          document.getElementById(tab.getAttribute('aria-controls')).hidden = !active;
+        }
+        if (index >= 0) {
+          const dish = menu.querySelectorAll('[role="tabpanel"]:not([hidden]) li')[index];
+          if (dish) menu.scrollTop += dish.getBoundingClientRect().top - header.getBoundingClientRect().bottom;
+        } else {
+          menu.scrollTop = 0;
+        }
+      }
+      for (const tab of tabs) {
+        tab.addEventListener('click', () => {
+          if (lunchLanguage === tab.lang) return;
+          lunchLanguage = tab.lang;
+          selectLanguage(lunchLanguage);
+          try { localStorage.setItem(languageKey, lunchLanguage); } catch { /* Session only. */ }
+        });
+        tab.addEventListener('keydown', event => {
+          if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
+          event.preventDefault();
+          const next = event.key === 'Home' ? tabs[0] : event.key === 'End' ? tabs[1] : tabs.find(t => t !== tab);
+          next.focus({ preventScroll: true });
+          next.click();
+        });
+      }
       button.addEventListener('click', () => {
+        selectLanguage(lunchLanguage);
         menu.showModal();
         menu.scrollTop = 0;
       });
