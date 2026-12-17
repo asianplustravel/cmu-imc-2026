@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#1f3b28">
   <title>Chiang Mai Day Tours · CMU IMC 2026</title>
   <link rel="icon" href="assets/imc-icon.png">
-  <link rel="stylesheet" href="guide.css?v=route-teams">
+  <link rel="stylesheet" href="guide.css?v=separate-routes">
 </head>
 <body>
   <a class="skip" href="#routes">Skip to tour routes</a>
@@ -47,6 +47,11 @@
     </section>
 
       <article class="route route-01 wrap" id="route-01" tabindex="-1">
+        <nav class="route-bar" aria-label="Route 01 navigation">
+          <a href="#routes">‹ Change route</a>
+          <time datetime="2026-12-20">20 Dec 2026</time>
+          <a href="#gallery">Photo gallery</a>
+        </nav>
         <header class="route-header">
           <img class="route-icon" src="assets/hugchang-elephant-mo-hom.webp" width="92" height="92" alt="" loading="lazy">
           <div>
@@ -162,6 +167,11 @@
       </article>
 
       <article class="route route-02 wrap" id="route-02" tabindex="-1">
+        <nav class="route-bar" aria-label="Route 02 navigation">
+          <a href="#routes">‹ Change route</a>
+          <time datetime="2026-12-20">20 Dec 2026</time>
+          <a href="#gallery">Photo gallery</a>
+        </nav>
         <header class="route-header">
           <img class="route-icon" src="assets/on-tai-color-tie-dye-and-rice.jpg" width="92" height="92" alt="" loading="lazy">
           <div>
@@ -314,5 +324,33 @@
       </div>
     </div>
   </footer>
+  <script>
+    const tours = document.querySelectorAll('article.route');
+    const overview = document.getElementById('route-maps');
+    const homeTitle = document.title;
+    const backToTop = document.querySelector('footer a[href="#top"]');
+
+    function showRoute(event) {
+      // Printed QR codes and existing team links use these fragment IDs.
+      const target = document.getElementById(location.hash.slice(1));
+      let current = target?.closest('article.route');
+      if (target?.id === 'gallery') {
+        const previous = event ? new URL(event.oldURL).hash.slice(1) : '';
+        current = document.getElementById(history.state?.tour || previous)?.closest('article.route');
+        if (current) history.replaceState({ tour: current.id }, '');
+      }
+      for (const tour of tours) tour.hidden = tour !== current;
+      overview.hidden = Boolean(current);
+      document.title = current ? current.querySelector('.kicker').textContent + ' · CMU IMC 2026' : homeTitle;
+      backToTop.href = current ? '#' + current.id : '#top';
+      if (event && target) {
+        target.scrollIntoView({ behavior: 'instant' });
+        if (target.hasAttribute('tabindex')) target.focus({ preventScroll: true });
+      }
+    }
+
+    showRoute();
+    window.addEventListener('hashchange', showRoute);
+  </script>
 </body>
 </html>
