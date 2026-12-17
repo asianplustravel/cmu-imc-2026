@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#1f3b28">
   <title>Chiang Mai Day Tours · CMU IMC 2026</title>
   <link rel="icon" href="assets/imc-icon.png">
-  <link rel="stylesheet" href="guide.css?v=route-tabs">
+  <link rel="stylesheet" href="guide.css?v=day-guide-2">
 </head>
 <body>
   <a class="skip" href="#routes">Skip to tour routes</a>
@@ -32,7 +32,7 @@
     <section class="wrap choose" id="routes" aria-labelledby="route-heading" tabindex="-1">
       <div class="section-heading">
         <h2 id="route-heading">Find your route</h2>
-        <div class="route-resources"><a href="#route-maps" class="text-link">Travel maps</a><a href="#gallery" class="text-link">Photo gallery</a></div>
+        <div class="route-resources"><a href="#route-maps" class="text-link">Travel maps</a><a href="#gallery" class="text-link">Videos &amp; photos</a></div>
       </div>
       <nav class="route-links" aria-label="Tour routes">
         <a href="#route-01" class="route-choice choice-01">
@@ -54,22 +54,32 @@
         <nav class="route-bar" aria-label="Route 01 navigation">
           <a href="#routes">‹ All tours</a>
           <time datetime="2026-12-20">20 Dec 2026</time>
-          <a href="#gallery">Photo gallery</a>
+          <a href="#videos">Videos ▷</a>
         </nav>
         <header class="route-header">
-          <img class="route-icon" src="assets/hugchang-elephant-mo-hom.webp" width="92" height="92" alt="" loading="lazy">
-          <div>
+          <div class="cover-copy">
             <p class="kicker">Route 01 · Hugchang</p>
             <h2>Elephant Care &amp; Jungle Living Experience</h2>
-            <p>Spend the afternoon at Hugchang learning about elephant care, making herbal soap and joining hands-on activities with your group.</p>
-            <div class="route-resources">
-              <a class="text-link group-jump" href="#groups-01" aria-label="Group A/B schedule for Route 01">Group A/B schedule</a>
-              <a class="text-link group-jump" href="#team-01" aria-label="Meet your team for Route 01">Meet your team</a>
+            <p>Make herbal treats, feed the elephants and join them at the river.</p>
+            <a class="team-link" href="#team-01">Meet your team →</a>
+          </div>
+          <div class="cover-art">
+            <img src="assets/cover-hugchang.jpg" alt="" width="960" height="960" loading="lazy">
+            <input type="checkbox" id="pause-01" class="sr-only firefly-toggle" aria-label="Pause cover animation">
+            <label for="pause-01" class="firefly-control" title="Pause or resume cover animation"><span aria-hidden="true"></span></label>
+            <div class="fireflies" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span>
             </div>
           </div>
         </header>
+        <nav class="tour-menu" aria-label="Route 01 shortcuts">
+          <a href="#schedule-01">Program</a>
+          <a href="#groups-01">Group A/B</a>
+          <a href="#maps-01">Maps</a>
+          <a href="#gallery">Gallery</a>
+        </nav>
         <div class="route-layout">
-          <section class="panel program" aria-labelledby="program-01">
+          <section class="panel program" id="schedule-01" tabindex="-1" aria-labelledby="program-01">
             <h3 id="program-01">Tour program</h3>
             <ol class="timeline">
               <li><time>12:00</time><span>Depart from Chiang Mai University</span></li>
@@ -94,23 +104,71 @@
               </div>
               <div class="group-result group-result-a">
                 <ol aria-label="Route 01, Group A activity rotation">
-                  <li><span class="slot">14:30–14:50</span><span><small class="station-tag">Station 1</small>Change into traditional mahout clothing</span></li>
-                  <li><span class="slot">14:50–15:05</span><span><small class="station-tag">Station 2</small>Learn about elephant care and behavior</span></li>
-                  <li><span class="slot">15:05–15:20</span><span><small class="station-tag">Station 3</small>Make herbal sticky rice balls for the elephants</span></li>
-                  <li><span class="slot">15:20–15:35</span><span><small class="station-tag">Station 4</small>Feed and take photos with the elephants</span></li>
-                  <li><span class="slot">15:35–15:50</span><span><small class="station-tag">Station 5</small>Make herbal soap</span></li>
-                  <li><span class="slot">15:50–16:05</span><span><small class="station-tag">Station 6</small>Help bathe the elephants</span></li>
+                  <li class="station">
+                    <span class="slot">14:30–14:50</span>
+                    <span><small class="station-tag">Station 1</small>Change into traditional mahout clothing</span>
+                    <img src="assets/station-01-1.jpg" alt="Station 1 sign" width="384" height="1023" loading="lazy" decoding="async">
+                  </li>
+                  <li class="station">
+                    <span class="slot">14:50–15:05</span>
+                    <span><small class="station-tag">Station 2</small>Learn about elephant care and behavior</span>
+                    <img src="assets/station-01-2.jpg" alt="Station 2 sign" width="384" height="1023" loading="lazy" decoding="async">
+                  </li>
+                  <li class="station">
+                    <span class="slot">15:05–15:20</span>
+                    <span><small class="station-tag">Station 3</small>Make herbal sticky rice balls for the elephants</span>
+                    <img src="assets/station-01-3.jpg" alt="Station 3 sign" width="384" height="1023" loading="lazy" decoding="async">
+                  </li>
+                  <li class="station">
+                    <span class="slot">15:20–15:35</span>
+                    <span><small class="station-tag">Station 4</small>Feed and take photos with the elephants</span>
+                    <img src="assets/station-01-4.jpg" alt="Station 4 sign" width="384" height="1023" loading="lazy" decoding="async">
+                  </li>
+                  <li class="station">
+                    <span class="slot">15:35–15:50</span>
+                    <span><small class="station-tag">Station 5</small>Make herbal soap</span>
+                    <img src="assets/station-01-5.jpg" alt="Station 5 sign" width="384" height="1023" loading="lazy" decoding="async">
+                  </li>
+                  <li class="station">
+                    <span class="slot">15:50–16:05</span>
+                    <span><small class="station-tag">Station 6</small>Help bathe the elephants</span>
+                    <img src="assets/station-01-6.jpg" alt="Station 6 sign" width="384" height="1023" loading="lazy" decoding="async">
+                  </li>
                   <li><span class="slot">16:05–16:25</span><span>Change back into your own clothes</span></li>
                 </ol>
               </div>
               <div class="group-result group-result-b">
                 <ol aria-label="Route 01, Group B activity rotation">
-                  <li><span class="slot">14:30–14:45</span><span><small class="station-tag">Station 2</small>Learn about elephant care and behavior</span></li>
-                  <li><span class="slot">14:45–15:05</span><span><small class="station-tag">Station 1</small>Change into traditional mahout clothing</span></li>
-                  <li><span class="slot">15:05–15:20</span><span><small class="station-tag">Station 5</small>Make herbal soap</span></li>
-                  <li><span class="slot">15:20–15:35</span><span><small class="station-tag">Station 6</small>Help bathe the elephants</span></li>
-                  <li><span class="slot">15:35–15:50</span><span><small class="station-tag">Station 3</small>Make herbal sticky rice balls for the elephants</span></li>
-                  <li><span class="slot">15:50–16:05</span><span><small class="station-tag">Station 4</small>Feed and take photos with the elephants</span></li>
+                  <li class="station">
+                    <span class="slot">14:30–14:45</span>
+                    <span><small class="station-tag">Station 2</small>Learn about elephant care and behavior</span>
+                    <img src="assets/station-01-2.jpg" alt="Station 2 sign" width="384" height="1023" loading="lazy" decoding="async">
+                  </li>
+                  <li class="station">
+                    <span class="slot">14:45–15:05</span>
+                    <span><small class="station-tag">Station 1</small>Change into traditional mahout clothing</span>
+                    <img src="assets/station-01-1.jpg" alt="Station 1 sign" width="384" height="1023" loading="lazy" decoding="async">
+                  </li>
+                  <li class="station">
+                    <span class="slot">15:05–15:20</span>
+                    <span><small class="station-tag">Station 5</small>Make herbal soap</span>
+                    <img src="assets/station-01-5.jpg" alt="Station 5 sign" width="384" height="1023" loading="lazy" decoding="async">
+                  </li>
+                  <li class="station">
+                    <span class="slot">15:20–15:35</span>
+                    <span><small class="station-tag">Station 6</small>Help bathe the elephants</span>
+                    <img src="assets/station-01-6.jpg" alt="Station 6 sign" width="384" height="1023" loading="lazy" decoding="async">
+                  </li>
+                  <li class="station">
+                    <span class="slot">15:35–15:50</span>
+                    <span><small class="station-tag">Station 3</small>Make herbal sticky rice balls for the elephants</span>
+                    <img src="assets/station-01-3.jpg" alt="Station 3 sign" width="384" height="1023" loading="lazy" decoding="async">
+                  </li>
+                  <li class="station">
+                    <span class="slot">15:50–16:05</span>
+                    <span><small class="station-tag">Station 4</small>Feed and take photos with the elephants</span>
+                    <img src="assets/station-01-4.jpg" alt="Station 4 sign" width="384" height="1023" loading="lazy" decoding="async">
+                  </li>
                   <li><span class="slot">16:05–16:25</span><span>Change back into your own clothes</span></li>
                 </ol>
               </div>
@@ -150,7 +208,7 @@
             </li>
           </ul>
         </section>
-        <section class="map panel">
+        <section class="map panel" id="maps-01" tabindex="-1">
           <h3>Travel map · Route 01</h3>
           <div class="map-image">
             <picture>
@@ -178,22 +236,32 @@
         <nav class="route-bar" aria-label="Route 02 navigation">
           <a href="#routes">‹ All tours</a>
           <time datetime="2026-12-20">20 Dec 2026</time>
-          <a href="#gallery">Photo gallery</a>
+          <a href="#videos">Videos ▷</a>
         </nav>
         <header class="route-header">
-          <img class="route-icon" src="assets/on-tai-color-tie-dye-and-rice.jpg" width="92" height="92" alt="" loading="lazy">
-          <div>
+          <div class="cover-copy">
             <p class="kicker">Route 02 · On Tai</p>
             <h2>On Tai Cultural Village &amp; Local Living Experience</h2>
-            <p>Meet the On Tai community, try natural tie-dyeing and learn how to plant rice using the throwing method.</p>
-            <div class="route-resources">
-              <a class="text-link group-jump" href="#groups-02" aria-label="Group A/B schedule for Route 02">Group A/B schedule</a>
-              <a class="text-link group-jump" href="#team-02" aria-label="Meet your team for Route 02">Meet your team</a>
+            <p>Try natural tie-dye and toss rice seedlings into the paddy at On Tai Farm.</p>
+            <a class="team-link" href="#team-02">Meet your team →</a>
+          </div>
+          <div class="cover-art">
+            <img src="assets/cover-on-tai.jpg" alt="" width="960" height="960" loading="lazy">
+            <input type="checkbox" id="pause-02" class="sr-only firefly-toggle" aria-label="Pause cover animation">
+            <label for="pause-02" class="firefly-control" title="Pause or resume cover animation"><span aria-hidden="true"></span></label>
+            <div class="fireflies" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span>
             </div>
           </div>
         </header>
+        <nav class="tour-menu" aria-label="Route 02 shortcuts">
+          <a href="#schedule-02">Program</a>
+          <a href="#groups-02">Group A/B</a>
+          <a href="#maps-02">Maps</a>
+          <a href="#gallery">Gallery</a>
+        </nav>
         <div class="route-layout">
-          <section class="panel program" aria-labelledby="program-02">
+          <section class="panel program" id="schedule-02" tabindex="-1" aria-labelledby="program-02">
             <h3 id="program-02">Tour program</h3>
             <ol class="timeline">
               <li><time>12:00</time><span>Depart from Chiang Mai University</span></li>
@@ -219,17 +287,33 @@
               <div class="group-result group-result-a">
                 <ol aria-label="Route 02, Group A activity rotation">
                   <li><span class="slot">14:30–14:45</span><span>Meet the local team and attend the activity briefing</span></li>
-                  <li><span class="slot">14:45–15:30</span><span><small class="station-tag">Station 1</small>Natural tie-dye workshop</span></li>
+                  <li class="station">
+                    <span class="slot">14:45–15:30</span>
+                    <span><small class="station-tag">Station 1</small>Natural tie-dye workshop</span>
+                    <img src="assets/station-02-1.jpg" alt="Station 1 sign" width="384" height="1023" loading="lazy" decoding="async">
+                  </li>
                   <li><span class="slot">15:30–15:45</span><span>Herbal drink, local snacks and station change</span></li>
-                  <li><span class="slot">15:45–16:30</span><span><small class="station-tag">Station 2</small>Rice planting by throwing method</span></li>
+                  <li class="station">
+                    <span class="slot">15:45–16:30</span>
+                    <span><small class="station-tag">Station 2</small>Rice planting by throwing method</span>
+                    <img src="assets/station-02-2.jpg" alt="Station 2 sign" width="384" height="1023" loading="lazy" decoding="async">
+                  </li>
                 </ol>
               </div>
               <div class="group-result group-result-b">
                 <ol aria-label="Route 02, Group B activity rotation">
                   <li><span class="slot">14:30–14:45</span><span>Meet the local team and attend the activity briefing</span></li>
-                  <li><span class="slot">14:45–15:30</span><span><small class="station-tag">Station 2</small>Rice planting by throwing method</span></li>
+                  <li class="station">
+                    <span class="slot">14:45–15:30</span>
+                    <span><small class="station-tag">Station 2</small>Rice planting by throwing method</span>
+                    <img src="assets/station-02-2.jpg" alt="Station 2 sign" width="384" height="1023" loading="lazy" decoding="async">
+                  </li>
                   <li><span class="slot">15:30–15:45</span><span>Herbal drink, local snacks and station change</span></li>
-                  <li><span class="slot">15:45–16:30</span><span><small class="station-tag">Station 1</small>Natural tie-dye workshop</span></li>
+                  <li class="station">
+                    <span class="slot">15:45–16:30</span>
+                    <span><small class="station-tag">Station 1</small>Natural tie-dye workshop</span>
+                    <img src="assets/station-02-1.jpg" alt="Station 1 sign" width="384" height="1023" loading="lazy" decoding="async">
+                  </li>
                 </ol>
               </div>
             </fieldset>
@@ -267,7 +351,7 @@
             </li>
           </ul>
         </section>
-        <section class="map panel">
+        <section class="map panel" id="maps-02" tabindex="-1">
           <h3>Travel map · Route 02</h3>
           <div class="map-image">
             <picture>
@@ -295,7 +379,17 @@
         </picture>
       </div>
     </section>
-    <section class="gallery wrap" id="gallery" aria-labelledby="gallery-heading">
+    <section class="gallery wrap" id="gallery" aria-label="Videos and photos" tabindex="-1">
+      <section class="films panel" id="videos" tabindex="-1" aria-labelledby="film-title">
+        <iframe title="CMU IMC cultural trips video" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2FCMU.IMC%2Fvideos%2F2147232532858432%2F&amp;show_text=false&amp;width=360"></iframe>
+        <div>
+          <h2 id="film-title">CMU IMC on film</h2>
+          <p>Discover both Chiang Mai cultural trips in the CMU IMC reel.</p>
+          <a class="text-link" href="https://www.facebook.com/share/r/19x6L8kcxL/" target="_blank" rel="noopener">Watch the trip reel on Facebook ↗</a>
+          <h3>Nox Viola</h3>
+          <a class="text-link" href="https://www.facebook.com/share/r/1E7XodDQmJ/" target="_blank" rel="noopener">Watch the event reel on Facebook ↗</a>
+        </div>
+      </section>
       <div class="gallery-card panel">
         <h2 id="gallery-heading">Photo gallery</h2>
         <p>Find snapshots from the day in the CMU IMC 2026 photo album.</p>
@@ -342,9 +436,10 @@
       // Printed QR codes and existing team links use these fragment IDs.
       const target = document.getElementById(location.hash.slice(1));
       let current = target?.closest('article.route');
-      if (target?.id === 'gallery') {
+      if (target?.closest('#gallery')) {
         const previous = event ? new URL(event.oldURL).hash.slice(1) : '';
-        current = document.getElementById(history.state?.tour || previous)?.closest('article.route');
+        current = document.getElementById(history.state?.tour || previous)?.closest('article.route') ||
+          (event ? document.querySelector('article.route:not([hidden])') : null);
         if (current) history.replaceState({ tour: current.id }, '');
       }
       for (const tour of tours) tour.hidden = tour !== current;
@@ -357,6 +452,32 @@
       }
     }
 
+    // Use Chiang Mai time even when a visitor's phone is set to another zone.
+    const localClock = new Intl.DateTimeFormat('en-GB', {
+      timeZone: 'Asia/Bangkok', day: '2-digit', month: '2-digit', year: 'numeric',
+      hour: '2-digit', minute: '2-digit', hourCycle: 'h23'
+    });
+
+    function markCurrentActivity() {
+      const parts = Object.fromEntries(localClock.formatToParts(new Date()).map(part => [part.type, part.value]));
+      const eventDay = parts.year + '-' + parts.month + '-' + parts.day === '2026-12-20';
+      const now = parts.hour + ':' + parts.minute;
+      for (const row of document.querySelectorAll('.timeline li, .group-result li')) {
+        const [start, finish] = row.firstElementChild.textContent.split('–');
+        const end = finish || row.nextElementSibling?.firstElementChild.textContent;
+        if (eventDay && start <= now && now < end) row.setAttribute('aria-current', 'time');
+        else row.removeAttribute('aria-current');
+      }
+    }
+
+    for (const picker of document.querySelectorAll('.group-picker')) {
+      picker.addEventListener('change', () => {
+        picker.closest('.rotations').scrollIntoView({ block: 'start', behavior: 'instant' });
+      });
+    }
+
+    markCurrentActivity();
+    setInterval(markCurrentActivity, 15000);
     showRoute();
     window.addEventListener('hashchange', showRoute);
   </script>
