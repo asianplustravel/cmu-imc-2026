@@ -705,3 +705,36 @@ footer a:focus-visible { outline-color: #fff1ab; }
   .trip-switch span { display: block; }
   .allocation-link { width: 100%; padding-inline: .4rem; }
 }
+
+.name-entry { display: flex; gap: .45rem; }
+.name-entry input { min-width: 0; font-size: 1rem; }
+.name-entry input::-webkit-search-cancel-button { display: none; }
+.clear-name {
+  background: var(--cover-start); color: var(--accent); font: inherit; font-weight: bold;
+  white-space: nowrap; border-radius: .7rem; border: 1px solid var(--accent); padding: .35rem .65rem;
+  min-height: 44px; cursor: pointer;
+}
+.allocation .matches:not(:empty) { margin-top: .65rem; }
+.journeys { scroll-margin-top: 1rem; display: grid; gap: .8rem; }
+.journeys:not(:empty) { margin-top: .6rem; }
+.journey { border: 1px solid var(--edge); border-radius: 1rem; overflow: hidden; background: white; }
+.journey-head { background: var(--cover-start); padding: .8rem 1rem; }
+.passenger { display: block; font-size: 1.16rem; line-height: 1.3; overflow-wrap: anywhere; }
+.group-id { font-size: .9rem; color: var(--accent); }
+.legs { display: grid; grid-template-columns: 1fr 1fr; padding: .9rem 0; text-align: center; }
+.legs > div { display: grid; align-content: start; padding: 0 .25rem; }
+.legs .back { border-left: 1px solid var(--edge); }
+.leg-title { font-size: .94rem; font-weight: bold; }
+.bus-no { font-size: clamp(1.75rem, 7vw, 2.35rem); line-height: 1.3; color: var(--accent); }
+.guide-name { font-weight: bold; font-size: 1.05rem; }
+.stop { font-size: .9rem; }
+.journey .change-bus, .journey .stay-on:not(:empty) {
+  background: #fff0d9; color: #823700; border-left: .35rem solid #e76b10;
+  padding: .75rem .85rem; margin: 0; font-size: 1rem;
+}
+.change-bus span { display: block; }
+.journey .stay-on:not(:empty) { border-color: var(--accent); color: var(--ink); background: var(--cover-start); }
+@media(min-width: 52rem) { .journeys { grid-template-columns: repeat(2,minmax(0,1fr)); } .journey:only-child { grid-column: 1 / -1; } }
+@media(max-width: 32rem) { .leg-title span, .clear-name span { display: block; } .journey-head { padding: .7rem; } }
+.journey[data-route="01"] { --accent: #704524; --cover-start: #fff7d8; }
+.journey[data-route="02"] { --accent: #355b3f; --cover-start: #e3f4ed; }
