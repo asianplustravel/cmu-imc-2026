@@ -654,3 +654,11 @@ footer a:focus-visible { outline-color: #fff1ab; }
   padding: .15rem .45rem;
 }
 .lunch .halal-set li:last-child { border: 0; }
+
+.lunch .buffet-status {
+  display: table;
+  margin: .8rem 0 .5rem;
+  padding: .35rem .65rem;
+  font-size: 1rem;
+  white-space: normal;
+}
