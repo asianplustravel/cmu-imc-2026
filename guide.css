@@ -637,7 +637,7 @@ footer a:focus-visible { outline-color: #fff1ab; }
   border: 2px solid var(--accent);
   border-radius: .7rem;
 }
-.lunch .halal-set h4 {
+.lunch .halal-set h4, .lunch .meal-heading {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
@@ -645,7 +645,9 @@ footer a:focus-visible { outline-color: #fff1ab; }
   gap: .5rem;
   margin-top: 0;
 }
-.lunch .halal-set h4 span {
+.lunch .meal-count {
+  color: #086444;
+  white-space: nowrap;
   font: 700 .85rem system-ui, sans-serif;
   border: 1px solid currentColor;
   border-radius: .35rem;
