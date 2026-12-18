@@ -628,3 +628,27 @@ footer a:focus-visible { outline-color: #fff1ab; }
   .films { grid-template-columns: 1fr; }
   .films iframe { max-width: 20rem; margin-inline: auto; }
 }
+
+.lunch .halal-set {
+  --accent: #086444;
+  --edge: #b1d6c7;
+  margin-top: 1rem;
+  padding: .8rem;
+  border: 2px solid var(--accent);
+  border-radius: .7rem;
+}
+.lunch .halal-set h4 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: .5rem;
+  margin-top: 0;
+}
+.lunch .halal-set h4 span {
+  font: 700 .85rem system-ui, sans-serif;
+  border: 1px solid currentColor;
+  border-radius: .35rem;
+  padding: .15rem .45rem;
+}
+.lunch .halal-set li:last-child { border: 0; }
