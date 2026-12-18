@@ -662,3 +662,46 @@ footer a:focus-visible { outline-color: #fff1ab; }
   font-size: 1rem;
   white-space: normal;
 }
+
+.allocation-link {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: center;
+  gap: .15rem .55rem; width: fit-content; background: var(--accent); color: white;
+  min-height: 44px; padding: .55rem 1rem; margin-top: .55rem;
+  font-weight: bold; border-radius: .8rem; text-decoration: none;
+}
+.allocation { margin-top: .8rem; scroll-margin-top: 1rem; }
+.allocation [hidden] { display: none; }
+.allocation h3 + p { color: var(--accent); }
+.allocation label { display: block; margin: .95rem 0 .3rem; font-weight: bold; }
+.allocation input {
+  display: block; width: 100%; border: 1px solid var(--accent);
+  border-radius: .7rem; padding: .7rem; font: inherit; color: var(--ink); background: white;
+}
+.trip-switch { display: flex; gap: .5rem; margin: .8rem 0; }
+.trip-switch button {
+  flex: 1; border: 1px solid var(--accent); border-radius: .7rem; padding: .55rem .25rem;
+  font: inherit; font-weight: bold; cursor: pointer; background: transparent; color: var(--accent);
+}
+.trip-switch button[aria-pressed=true] { color: white; background: var(--accent); }
+.trip-note { margin-block: .65rem; font-size: .95rem; }
+.trip-note span, .allocation summary small { display: block; }
+.matches { font-weight: bold; color: var(--accent); }
+.allocation details { border: 1px solid var(--edge); border-radius: .8rem; margin-top: .55rem; }
+.allocation summary {
+  display: flex; align-items: center; gap: .6rem; padding: .75rem; cursor: pointer;
+  background: var(--cover-start); color: var(--accent); border-radius: .8rem; font-weight: bold;
+}
+.allocation summary::-webkit-details-marker { display: none; }
+.allocation summary::before { content: '+'; font-size: 1.35rem; }
+.allocation details[open] summary::before { content: '−'; }
+.allocation summary b { margin-left: auto; white-space: nowrap; font-size: .92rem; }
+.allocation small { font-size: .88rem; font-weight: 500; }
+.allocation ol { margin: 0; padding: 0 .8rem 0 2.6rem; }
+.allocation li { padding: .55rem 0; border-bottom: 1px solid var(--edge); overflow-wrap: anywhere; }
+.allocation li span { font-weight: bold; }
+.allocation li small { display: block; color: var(--accent); }
+.allocation li:last-child { border: 0; }
+@media(max-width: 36rem) {
+  .trip-switch span { display: block; }
+  .allocation-link { width: 100%; padding-inline: .4rem; }
+}
