@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#1f3b28">
   <title>Chiang Mai Day Tours · CMU IMC 2026</title>
   <link rel="icon" href="assets/imc-icon.png">
-  <link rel="stylesheet" href="guide.css?v=offline-6">
+  <link rel="stylesheet" href="guide.css?v=offline-7">
 </head>
 <body>
   <a class="skip" href="#routes">Skip to tour routes</a>
@@ -23,6 +23,7 @@
       <h1>Chiang Mai<br>Day Tours</h1>
       <time class="event-date" datetime="2026-12-20">Sunday, 20 December 2026</time>
       <div class="hero-links">
+        <a class="allocation-link" href="#find-bus"><svg aria-hidden="true" width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg><span>Find My Bus <span lang="th">ค้นหารถของฉัน</span></span><span aria-hidden="true">→</span></a>
         <a class="button hero-button" href="#routes">View tour program</a>
         <a class="service-credit" href="#service">Service by Asian Plus Travel</a>
       </div>
@@ -30,6 +31,16 @@
   </header>
   <main>
     <section class="wrap choose" id="routes" aria-labelledby="route-heading" tabindex="-1">
+      <section class="allocation panel home-search" id="find-bus" tabindex="-1" aria-labelledby="lookup-title" hidden>
+        <h3 id="lookup-title">Find My Bus · <span lang="th">ค้นหารถของฉัน</span></h3>
+        <label for="all-names">Find your name · <span lang="th">ค้นหาชื่อหรือนามสกุล</span></label>
+        <div class="name-entry">
+          <input type="search" id="all-names" autocomplete="off" spellcheck="false" enterkeyhint="search" placeholder="Both routes / ทั้งสองเส้นทาง" />
+          <button type="button" class="clear-name" hidden>Clear <span lang="th">ล้าง</span></button>
+        </div>
+        <p class="matches" role="status"></p>
+        <div class="journeys"></div>
+      </section>
       <div class="section-heading">
         <h2 id="route-heading">Find your route</h2>
         <div class="route-resources"><a href="#route-maps" class="text-link">Travel maps</a><a href="#gallery" class="text-link">Videos</a><a href="https://photos.app.goo.gl/YLsigvRYQ8PizXnf7" class="photos-link" target="_blank" rel="noopener"><span class="photo-icon" aria-hidden="true"></span>Route 01 photos ↗</a>
@@ -59,6 +70,7 @@
           <time datetime="2026-12-20">20 Dec 2026</time>
           <a href="#videos">Videos ▷</a>
         </nav>
+        <a class="allocation-link" href="#allocation-01"><svg aria-hidden="true" width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg><span>Find My Bus <span lang="th">ค้นหารถของฉัน</span></span><span aria-hidden="true">→</span></a>
         <header class="route-header">
           <div class="cover-copy">
             <p class="kicker">Route 01 · Hugchang</p>
@@ -66,7 +78,6 @@
             <p>Make herbal treats, feed the elephants and join them at the river.</p>
             <a class="team-link" href="#team-01">Bus &amp; team →</a>
             <a class="help-link" href="#team-contact">Need help?</a>
-            <a class="allocation-link" href="#allocation-01">Bus Allocation <span lang="th">รายชื่อขึ้นรถ</span> →</a>
           </div>
           <div class="cover-art">
             <img src="assets/cover-hugchang.jpg" alt="" width="960" height="960" loading="lazy">
@@ -301,7 +312,7 @@
           </ul>
         </section>
         <section class="panel allocation" id="allocation-01" tabindex="-1" aria-labelledby="allocation-01-title">
-          <h3 id="allocation-01-title">Bus Allocation · Route 01</h3>
+          <h3 id="allocation-01-title">Find My Bus · Route 01</h3>
           <p lang="th">รายชื่อขึ้นรถ เส้นทาง 01</p>
           <label for="allocation-01-search">Find your name · <span lang="th">ค้นหาชื่อหรือนามสกุล</span></label>
           <div class="name-entry">
@@ -564,6 +575,7 @@
           <time datetime="2026-12-20">20 Dec 2026</time>
           <a href="#videos-02">Videos ▷</a>
         </nav>
+        <a class="allocation-link" href="#allocation-02"><svg aria-hidden="true" width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg><span>Find My Bus <span lang="th">ค้นหารถของฉัน</span></span><span aria-hidden="true">→</span></a>
         <header class="route-header">
           <div class="cover-copy">
             <p class="kicker">Route 02 · On Tai</p>
@@ -571,7 +583,6 @@
             <p>Try natural tie-dye and toss rice seedlings into the paddy at On Tai Farm.</p>
             <a class="team-link" href="#team-02">Bus &amp; team →</a>
             <a class="help-link" href="#team-contact">Need help?</a>
-            <a class="allocation-link" href="#allocation-02">Bus Allocation <span lang="th">รายชื่อขึ้นรถ</span> →</a>
           </div>
           <div class="cover-art">
             <img src="assets/cover-on-tai.jpg" alt="" width="960" height="960" loading="lazy">
@@ -794,7 +805,7 @@
           </ul>
         </section>
         <section class="panel allocation" id="allocation-02" tabindex="-1" aria-labelledby="allocation-02-title">
-          <h3 id="allocation-02-title">Bus Allocation · Route 02</h3>
+          <h3 id="allocation-02-title">Find My Bus · Route 02</h3>
           <p lang="th">รายชื่อขึ้นรถ เส้นทาง 02</p>
           <label for="allocation-02-search">Find your name · <span lang="th">ค้นหาชื่อหรือนามสกุล</span></label>
           <div class="name-entry">
@@ -1092,6 +1103,7 @@
     function showRoute(event) {
       // Printed QR codes and existing team links use these fragment IDs.
       const target = document.getElementById(location.hash.slice(1));
+      document.getElementById('find-bus').hidden = target?.id !== 'find-bus';
       let current = target?.closest('article.route');
       if (target === films) {
         const previous = event ? new URL(event.oldURL).hash.slice(1) : '';
@@ -1204,6 +1216,7 @@
     const allocations = [...document.querySelectorAll('.allocation')];
     const journeys = [];
     for (const panel of allocations) {
+      if (panel.id === 'find-bus') continue;
       const route = panel.id.slice(-2);
       const guides = [...panel.closest('.route').querySelectorAll('.bus-picker button span')];
       const [outbound, returning] = panel.querySelectorAll('.trip');
@@ -1258,14 +1271,14 @@
       const results = panel.querySelector('.journeys');
       const status = panel.querySelector('.matches');
       const picker = panel.querySelector('.trip-switch');
-      const buttons = picker.querySelectorAll('button');
+      const buttons = panel.querySelectorAll('.trip-switch button');
       const trips = panel.querySelectorAll('.trip');
       function filterNames() {
         const term = normalizeName(search.value);
         clear.hidden = !search.value;
         results.replaceChildren();
-        picker.hidden = Boolean(term);
-        const selected = picker.querySelector('[aria-pressed="true"]').getAttribute('aria-controls');
+        if (picker) picker.hidden = Boolean(term);
+        const selected = picker?.querySelector('[aria-pressed="true"]').getAttribute('aria-controls');
         for (const trip of trips) trip.hidden = Boolean(term) || trip.id !== selected;
         status.textContent = '';
         if (!term) return;
