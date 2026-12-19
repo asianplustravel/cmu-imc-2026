@@ -1,11 +1,11 @@
 // Change the revision with each release. Each install is an atomic snapshot.
 const prefix = 'cmu-imc-2026-guide:';
-const version = prefix + 'offline-7';
+const version = prefix + 'offline-8';
 const root = self.registration.scope;
 const page = new URL('index.html', root).href;
 const files = [
   'index.html',
-  'guide.css?v=offline-7',
+  'guide.css?v=offline-8',
   'assets/apt-logo-offwhite.svg',
   'assets/coach-example.png',
   'assets/coach-sign-1.jpg',
